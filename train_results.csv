@@ -1,0 +1,713 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked,Surname,FamilyID,Predicted_Survived,Prob_NotSurvived,Prob_Survived,Correct
+1,0,3,"Braund, Mr. Owen Harris",0,22.0,1,0,A/5 21171,7.25,,2.0,Braund,Braund_3,0,0.7482602,0.25173983,1
+2,1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",1,38.0,1,0,PC 17599,71.2833,C85,0.0,Cumings,Cumings_1,1,0.3283996,0.67160034,1
+3,1,3,"Heikkinen, Miss. Laina",1,26.0,0,0,STON/O2. 3101282,7.925,,2.0,Heikkinen,Heikkinen_3,0,0.58139336,0.41860664,0
+4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",1,35.0,1,0,113803,53.1,C123,2.0,Futrelle,Futrelle_1,1,0.49602202,0.50397795,1
+5,0,3,"Allen, Mr. William Henry",0,35.0,0,0,373450,8.05,,2.0,Allen,Allen_3,0,0.7560676,0.24393246,1
+7,0,1,"McCarthy, Mr. Timothy J",0,54.0,0,0,17463,51.8625,E46,2.0,McCarthy,McCarthy_1,0,0.61629516,0.38370478,1
+8,0,3,"Palsson, Master. Gosta Leonard",0,2.0,3,1,349909,21.075,,2.0,Palsson,Palsson_3,0,0.6019323,0.39806765,1
+9,1,3,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",1,27.0,0,2,347742,11.1333,,2.0,Johnson,Johnson_3,0,0.70584,0.29416007,0
+10,1,2,"Nasser, Mrs. Nicholas (Adele Achem)",1,14.0,1,0,237736,30.0708,,0.0,Nasser,Nasser_2,0,0.50863874,0.49136126,0
+12,1,1,"Bonnell, Miss. Elizabeth",1,58.0,0,0,113783,26.55,C103,2.0,Bonnell,Bonnell_1,1,0.45057642,0.5494235,1
+13,0,3,"Saundercock, Mr. William Henry",0,20.0,0,0,A/5. 2151,8.05,,2.0,Saundercock,Saundercock_3,0,0.7420907,0.2579093,1
+14,0,3,"Andersson, Mr. Anders Johan",0,39.0,1,5,347082,31.275,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,1
+15,0,3,"Vestrom, Miss. Hulda Amanda Adolfina",1,14.0,0,0,350406,7.8542,,2.0,Vestrom,Vestrom_3,0,0.5672863,0.4327137,1
+16,1,2,"Hewlett, Mrs. (Mary D Kingcome) ",1,55.0,0,0,248706,16.0,,2.0,Hewlett,Hewlett_2,0,0.5290333,0.47096673,0
+17,0,3,"Rice, Master. Eugene",0,2.0,4,1,382652,29.125,,1.0,Rice,Rice_3,0,0.65795904,0.34204093,1
+18,1,2,"Williams, Mr. Charles Eugene",0,29.69911764705882,0,0,244373,13.0,,2.0,Williams,Williams_2,0,0.6907614,0.30923864,0
+19,0,3,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",1,31.0,1,0,345763,18.0,,2.0,Vander Planke,Vander Planke_3,0,0.6350211,0.36497897,1
+20,1,3,"Masselmani, Mrs. Fatima",1,29.69911764705882,0,0,2649,7.225,,0.0,Masselmani,Masselmani_3,0,0.51754373,0.48245627,0
+21,0,2,"Fynney, Mr. Joseph J",0,35.0,0,0,239865,26.0,,2.0,Fynney,Fynney_2,0,0.6734675,0.32653245,1
+22,1,2,"Beesley, Mr. Lawrence",0,34.0,0,0,248698,13.0,D56,2.0,Beesley,Beesley_2,0,0.6953649,0.30463508,0
+23,1,3,"McGowan, Miss. Anna ""Annie""",1,15.0,0,0,330923,8.0292,,1.0,McGowan,McGowan_3,0,0.5325405,0.46745944,0
+25,0,3,"Palsson, Miss. Torborg Danira",1,8.0,3,1,349909,21.075,,2.0,Palsson,Palsson_3,0,0.60193235,0.39806765,1
+27,0,3,"Emir, Mr. Farred Chehab",0,29.69911764705882,0,0,2631,7.225,,0.0,Emir,Emir_3,0,0.69698656,0.3030135,1
+28,0,1,"Fortune, Mr. Charles Alexander",0,19.0,3,2,19950,263.0,C23 C25 C27,2.0,Fortune,Fortune_1,1,0.30714813,0.69285184,0
+29,1,3,"O'Dwyer, Miss. Ellen ""Nellie""",1,29.69911764705882,0,0,330959,7.8792,,1.0,O'Dwyer,O'Dwyer_3,0,0.55065805,0.44934198,0
+30,0,3,"Todoroff, Mr. Lalio",0,29.69911764705882,0,0,349216,7.8958,,2.0,Todoroff,Todoroff_3,0,0.75160986,0.24839008,1
+33,1,3,"Glynn, Miss. Mary Agatha",1,29.69911764705882,0,0,335677,7.75,,1.0,Glynn,Glynn_3,0,0.5507948,0.44920516,0
+35,0,1,"Meyer, Mr. Edgar Joseph",0,28.0,1,0,PC 17604,82.1708,,0.0,Meyer,Meyer_1,1,0.39951578,0.6004842,0
+36,0,1,"Holverson, Mr. Alexander Oskar",0,42.0,1,0,113789,52.0,,2.0,Holverson,Holverson_1,1,0.49995354,0.50004643,0
+37,1,3,"Mamee, Mr. Hanna",0,29.69911764705882,0,0,2677,7.2292,,0.0,Mamee,Mamee_3,0,0.6969829,0.3030171,0
+38,0,3,"Cann, Mr. Ernest Charles",0,21.0,0,0,A./5. 2152,8.05,,2.0,Cann,Cann_3,0,0.74312216,0.2568779,1
+39,0,3,"Vander Planke, Miss. Augusta Maria",1,18.0,2,0,345764,18.0,,2.0,Vander Planke,Vander Planke_3,0,0.6350211,0.36497897,1
+41,0,3,"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",1,40.0,1,0,7546,9.475,,2.0,Ahlin,Ahlin_3,0,0.5956981,0.40430188,1
+42,0,2,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",1,27.0,1,0,11668,21.0,,2.0,Turpin,Turpin_2,0,0.59168994,0.40831003,1
+43,0,3,"Kraeff, Mr. Theodor",0,29.69911764705882,0,0,349253,7.8958,,0.0,Kraeff,Kraeff_3,0,0.6964108,0.30358925,1
+44,1,2,"Laroche, Miss. Simonne Marie Anne Andree",1,3.0,1,2,SC/Paris 2123,41.5792,,0.0,Laroche,Laroche_2,1,0.45633695,0.54366297,1
+46,0,3,"Rogers, Mr. William John",0,29.69911764705882,0,0,S.C./A.4. 23567,8.05,,2.0,Rogers,Rogers_3,0,0.7514926,0.24850735,1
+47,0,3,"Lennon, Mr. Denis",0,29.69911764705882,1,0,370371,15.5,,1.0,Lennon,Lennon_3,0,0.7184752,0.28152475,1
+48,1,3,"O'Driscoll, Miss. Bridget",1,29.69911764705882,0,0,14311,7.75,,1.0,O'Driscoll,O'Driscoll_3,0,0.5507948,0.44920516,0
+49,0,3,"Samaan, Mr. Youssef",0,29.69911764705882,2,0,2662,21.6792,,0.0,Samaan,Samaan_3,0,0.68446994,0.31553006,1
+51,0,3,"Panula, Master. Juha Niilo",0,7.0,4,1,3101295,39.6875,,2.0,Panula,Panula_3,0,0.68693227,0.31306776,1
+52,0,3,"Nosworthy, Mr. Richard Cater",0,21.0,0,0,A/4. 39886,7.8,,2.0,Nosworthy,Nosworthy_3,0,0.74331665,0.25668332,1
+53,1,1,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",1,49.0,1,0,PC 17572,76.7292,D33,0.0,Harper,Harper_1,1,0.45178148,0.54821855,1
+54,1,2,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",1,29.0,1,0,2926,26.0,,2.0,Faunthorpe,Faunthorpe_2,1,0.48683774,0.5131623,1
+56,1,1,"Woolner, Mr. Hugh",0,29.69911764705882,0,0,19947,35.5,C52,2.0,Woolner,Woolner_1,0,0.6104066,0.38959345,0
+57,1,2,"Rugg, Miss. Emily",1,21.0,0,0,C.A. 31026,10.5,,2.0,Rugg,Rugg_2,1,0.49437934,0.50562066,1
+58,0,3,"Novel, Mr. Mansouer",0,28.5,0,0,2697,7.2292,,0.0,Novel,Novel_3,0,0.69569296,0.30430704,1
+59,1,2,"West, Miss. Constance Mirium",1,5.0,1,2,C.A. 34651,27.75,,2.0,West,West_2,0,0.5460096,0.4539903,0
+60,0,3,"Goodwin, Master. William Frederick",0,11.0,5,2,CA 2144,46.9,,2.0,Goodwin,Goodwin_3,0,0.65810955,0.34189042,1
+61,0,3,"Sirayanian, Mr. Orsen",0,22.0,0,0,2669,7.2292,,0.0,Sirayanian,Sirayanian_3,0,0.6883147,0.31168535,1
+62,1,1,"Icard, Miss. Amelie",1,38.0,0,0,113572,80.0,B28,3.0,Icard,Icard_1,1,0.41631082,0.58368915,1
+63,0,1,"Harris, Mr. Henry Birkhardt",0,45.0,1,0,36973,83.475,C83,2.0,Harris,Harris_1,1,0.46780306,0.532197,0
+65,0,1,"Stewart, Mr. Albert A",0,29.69911764705882,0,0,PC 17605,27.7208,,0.0,Stewart,Stewart_1,0,0.5549584,0.44504157,1
+69,1,3,"Andersson, Miss. Erna Alexandra",1,17.0,4,2,3101281,7.925,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,0
+70,0,3,"Kink, Mr. Vincenz",0,26.0,2,0,315151,8.6625,,2.0,Kink,Kink_3,0,0.74759346,0.25240654,1
+72,0,3,"Goodwin, Miss. Lillian Amy",1,16.0,5,2,CA 2144,46.9,,2.0,Goodwin,Goodwin_3,0,0.65810955,0.34189042,1
+74,0,3,"Chronopoulos, Mr. Apostolos",0,26.0,1,0,2680,14.4542,,0.0,Chronopoulos,Chronopoulos_3,0,0.6866436,0.31335643,1
+75,1,3,"Bing, Mr. Lee",0,32.0,0,0,1601,56.4958,,2.0,Bing,Bing_3,0,0.7130091,0.28699088,0
+76,0,3,"Moen, Mr. Sigurd Hansen",0,25.0,0,0,348123,7.65,F G73,2.0,Moen,Moen_3,0,0.74443454,0.25556546,1
+80,1,3,"Dowdell, Miss. Elizabeth",1,30.0,0,0,364516,12.475,,2.0,Dowdell,Dowdell_3,0,0.56628484,0.4337152,0
+81,0,3,"Waelens, Mr. Achille",0,22.0,0,0,345767,9.0,,2.0,Waelens,Waelens_3,0,0.743401,0.25659904,1
+82,1,3,"Sheerlinck, Mr. Jan Baptist",0,29.0,0,0,345779,9.5,,2.0,Sheerlinck,Sheerlinck_3,0,0.7497524,0.25024763,0
+84,0,1,"Carrau, Mr. Francisco M",0,28.0,0,0,113059,47.1,,2.0,Carrau,Carrau_1,0,0.5924377,0.4075624,1
+86,1,3,"Backstrom, Mrs. Karl Alfred (Maria Mathilda Gustafsson)",1,33.0,3,0,3101278,15.85,,2.0,Backstrom,Backstrom_3,0,0.6781066,0.32189342,0
+88,0,3,"Slocovski, Mr. Selman Francis",0,29.69911764705882,0,0,SOTON/OQ 392086,8.05,,2.0,Slocovski,Slocovski_3,0,0.7514926,0.24850735,1
+89,1,1,"Fortune, Miss. Mabel Helen",1,23.0,3,2,19950,263.0,C23 C25 C27,2.0,Fortune,Fortune_1,1,0.30714813,0.69285184,1
+90,0,3,"Celotti, Mr. Francesco",0,24.0,0,0,343275,8.05,,2.0,Celotti,Celotti_3,0,0.7461303,0.25386965,1
+91,0,3,"Christmann, Mr. Emil",0,29.0,0,0,343276,8.05,,2.0,Christmann,Christmann_3,0,0.7508592,0.2491408,1
+92,0,3,"Andreasson, Mr. Paul Edvin",0,20.0,0,0,347466,7.8542,,2.0,Andreasson,Andreasson_3,0,0.74224347,0.2577565,1
+93,0,1,"Chaffee, Mr. Herbert Fuller",0,46.0,1,0,W.E.P. 5734,61.175,E31,2.0,Chaffee,Chaffee_1,0,0.59804344,0.4019566,1
+94,0,3,"Dean, Mr. Bertram Frank",0,26.0,1,2,C.A. 2315,20.575,,2.0,Dean,Dean_3,0,0.724662,0.275338,1
+95,0,3,"Coxon, Mr. Daniel",0,59.0,0,0,364500,7.25,,2.0,Coxon,Coxon_3,0,0.7727355,0.22726443,1
+96,0,3,"Shorney, Mr. Charles Joseph",0,29.69911764705882,0,0,374910,8.05,,2.0,Shorney,Shorney_3,0,0.7514926,0.24850735,1
+99,1,2,"Doling, Mrs. John T (Ada Julia Bone)",1,34.0,0,1,231919,23.0,,2.0,Doling,Doling_2,1,0.48647872,0.5135213,1
+100,0,2,"Kantor, Mr. Sinai",0,34.0,1,0,244367,26.0,,2.0,Kantor,Kantor_2,0,0.5868464,0.4131536,1
+101,0,3,"Petranec, Miss. Matilda",1,28.0,0,0,349245,7.8958,,2.0,Petranec,Petranec_3,0,0.5837608,0.41623923,1
+102,0,3,"Petroff, Mr. Pastcho (""Pentcho"")",0,29.69911764705882,0,0,349215,7.8958,,2.0,Petroff,Petroff_3,0,0.74654543,0.2534545,1
+103,0,1,"White, Mr. Richard Frasar",0,21.0,0,1,35281,77.2875,D26,2.0,White,White_1,0,0.5709977,0.42900229,1
+104,0,3,"Johansson, Mr. Gustaf Joel",0,33.0,0,0,7540,8.6542,,2.0,Johansson,Johansson_3,0,0.75050366,0.24949636,1
+105,0,3,"Gustafsson, Mr. Anders Vilhelm",0,37.0,2,0,3101276,7.925,,2.0,Gustafsson,Gustafsson_3,0,0.7472169,0.25278312,1
+106,0,3,"Mionoff, Mr. Stoytcho",0,28.0,0,0,349207,7.8958,,2.0,Mionoff,Mionoff_3,0,0.7500593,0.24994062,1
+107,1,3,"Salkjelsvik, Miss. Anna Kristine",1,21.0,0,0,343120,7.65,,2.0,Salkjelsvik,Salkjelsvik_3,0,0.57581484,0.42418513,0
+108,1,3,"Moss, Mr. Albert Johan",0,29.69911764705882,0,0,312991,7.775,,2.0,Moss,Moss_3,0,0.7517017,0.24829821,0
+109,0,3,"Rekic, Mr. Tido",0,38.0,0,0,349249,7.8958,,2.0,Rekic,Rekic_3,0,0.7585903,0.24140973,1
+112,0,3,"Zabour, Miss. Hileni",1,14.5,1,0,2665,14.4542,,0.0,Zabour,Zabour_3,0,0.5004794,0.4995206,1
+113,0,3,"Barton, Mr. David John",0,22.0,0,0,324669,8.05,,2.0,Barton,Barton_3,0,0.74413925,0.25586078,1
+114,0,3,"Jussila, Miss. Katriina",1,20.0,1,0,4136,9.825,,2.0,Jussila,Jussila_3,0,0.64587164,0.35412833,1
+115,0,3,"Attalah, Miss. Malake",1,17.0,0,0,2627,14.4583,,0.0,Attalah,Attalah_3,0,0.6156309,0.38436908,1
+116,0,3,"Pekoniemi, Mr. Edvard",0,21.0,0,0,STON/O 2. 3101294,7.925,,2.0,Pekoniemi,Pekoniemi_3,0,0.74321944,0.2567806,1
+117,0,3,"Connors, Mr. Patrick",0,70.5,0,0,370369,7.75,,1.0,Connors,Connors_3,0,0.7545264,0.24547356,1
+118,0,2,"Turpin, Mr. William John Robert",0,29.0,1,0,11668,21.0,,2.0,Turpin,Turpin_2,0,0.59168994,0.40831003,1
+119,0,1,"Baxter, Mr. Quigg Edmond",0,24.0,0,1,PC 17558,247.5208,B58 B60,0.0,Baxter,Baxter_1,1,0.2780704,0.72192955,0
+120,0,3,"Andersson, Miss. Ellis Anna Maria",1,2.0,4,2,347082,31.275,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,1
+122,0,3,"Moore, Mr. Leonard Charles",0,29.69911764705882,0,0,A4. 54510,8.05,,2.0,Moore,Moore_3,0,0.7514926,0.24850735,1
+123,0,2,"Nasser, Mr. Nicholas",0,32.5,1,0,237736,30.0708,,0.0,Nasser,Nasser_2,0,0.50863874,0.49136126,1
+124,1,2,"Webber, Miss. Susan",1,32.5,0,0,27267,13.0,E101,2.0,Webber,Webber_2,1,0.4916513,0.5083487,1
+125,0,1,"White, Mr. Percival Wayland",0,54.0,0,1,35281,77.2875,D26,2.0,White,White_1,0,0.5709977,0.42900229,1
+126,1,3,"Nicola-Yarred, Master. Elias",0,12.0,1,0,2651,11.2417,,0.0,Nicola-Yarred,Nicola-Yarred_3,0,0.59291816,0.4070818,0
+127,0,3,"McMahon, Mr. Martin",0,29.69911764705882,0,0,370372,7.75,,1.0,McMahon,McMahon_3,0,0.72480917,0.27519077,1
+128,1,3,"Madsen, Mr. Fridtjof Arne",0,24.0,0,0,C 17369,7.1417,,2.0,Madsen,Madsen_3,0,0.7468313,0.25316867,0
+129,1,3,"Peter, Miss. Anna",1,29.69911764705882,1,1,2668,22.3583,F E69,0.0,Peter,Peter_3,0,0.5017236,0.4982764,0
+130,0,3,"Ekstrom, Mr. Johan",0,45.0,0,0,347061,6.975,,2.0,Ekstrom,Ekstrom_3,0,0.7643976,0.23560242,1
+131,0,3,"Drazenoic, Mr. Jozef",0,33.0,0,0,349241,7.8958,,0.0,Drazenoic,Drazenoic_3,0,0.6998538,0.3001462,1
+132,0,3,"Coelho, Mr. Domingos Fernandeo",0,20.0,0,0,SOTON/O.Q. 3101307,7.05,,2.0,Coelho,Coelho_3,0,0.7428705,0.25712946,1
+133,0,3,"Robins, Mrs. Alexander A (Grace Charity Laury)",1,47.0,1,0,A/5. 3337,14.5,,2.0,Robins,Robins_3,0,0.5980122,0.40198773,1
+134,1,2,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",1,29.0,1,0,228414,26.0,,2.0,Weisz,Weisz_2,1,0.48683774,0.5131623,1
+135,0,2,"Sobey, Mr. Samuel James Hayden",0,25.0,0,0,C.A. 29178,13.0,,2.0,Sobey,Sobey_2,0,0.6853679,0.31463212,1
+136,0,2,"Richard, Mr. Emile",0,23.0,0,0,SC/PARIS 2133,15.0458,,0.0,Richard,Richard_2,0,0.6201199,0.37988004,1
+139,0,3,"Osen, Mr. Olaf Elon",0,16.0,0,0,7534,9.2167,,2.0,Osen,Osen_3,0,0.742249,0.257751,1
+141,0,3,"Boulos, Mrs. Joseph (Sultana)",1,29.69911764705882,0,2,2678,15.2458,,0.0,Boulos,Boulos_3,0,0.57218045,0.42781952,1
+143,1,3,"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",1,24.0,1,0,STON/O2. 3101279,15.85,,2.0,Hakkarainen,Hakkarainen_3,0,0.6712189,0.32878116,0
+144,0,3,"Burke, Mr. Jeremiah",0,19.0,0,0,365222,6.75,,1.0,Burke,Burke_3,0,0.7142715,0.2857285,1
+145,0,2,"Andrew, Mr. Edgardo Samuel",0,18.0,0,0,231945,11.5,,2.0,Andrew,Andrew_2,0,0.67818093,0.32181907,1
+146,0,2,"Nicholls, Mr. Joseph Charles",0,19.0,1,1,C.A. 33112,36.75,,2.0,Nicholls,Nicholls_2,0,0.6431908,0.3568091,1
+147,1,3,"Andersson, Mr. August Edvard (""Wennerstrom"")",0,27.0,0,0,350043,7.7958,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,0
+148,0,3,"Ford, Miss. Robina Maggie ""Ruby""",1,9.0,2,2,W./C. 6608,34.375,,2.0,Ford,Ford_3,0,0.6041558,0.39584425,1
+149,0,2,"Navratil, Mr. Michel (""Louis M Hoffman"")",0,36.5,0,2,230080,26.0,F2,2.0,Navratil,Navratil_2,0,0.6581704,0.34182963,1
+150,0,2,"Byles, Rev. Thomas Roussel Davids",0,42.0,0,0,244310,13.0,,2.0,Byles,Byles_2,0,0.70311123,0.29688877,1
+151,0,2,"Bateman, Rev. Robert James",0,51.0,0,0,S.O.P. 1166,12.525,,2.0,Bateman,Bateman_2,0,0.71114975,0.28885025,1
+152,1,1,"Pears, Mrs. Thomas (Edith Wearne)",1,22.0,1,0,113776,66.6,C2,2.0,Pears,Pears_1,1,0.46891356,0.53108644,1
+153,0,3,"Meo, Mr. Alfonzo",0,55.5,0,0,A.5. 11206,8.05,,2.0,Meo,Meo_3,0,0.77020293,0.2297971,1
+154,0,3,"van Billiard, Mr. Austin Blyler",0,40.5,0,2,A/5. 851,14.5,,2.0,van Billiard,van Billiard_3,0,0.75557196,0.24442805,1
+155,0,3,"Olsen, Mr. Ole Martin",0,29.69911764705882,0,0,Fa 265302,7.3125,,2.0,Olsen,Olsen_3,0,0.75095916,0.24904084,1
+156,0,1,"Williams, Mr. Charles Duane",0,51.0,0,1,PC 17597,61.3792,,0.0,Williams,Williams_1,0,0.5438926,0.4561074,1
+157,1,3,"Gilnagh, Miss. Katherine ""Katie""",1,16.0,0,0,35851,7.7333,,1.0,Gilnagh,Gilnagh_3,0,0.5340821,0.46591786,0
+158,0,3,"Corn, Mr. Harry",0,30.0,0,0,SOTON/OQ 392090,8.05,,2.0,Corn,Corn_3,0,0.75176316,0.2482368,1
+159,0,3,"Smiljanic, Mr. Mile",0,29.69911764705882,0,0,315037,8.6625,,2.0,Smiljanic,Smiljanic_3,0,0.75102645,0.2489736,1
+160,0,3,"Sage, Master. Thomas Henry",0,29.69911764705882,8,2,CA. 2343,69.55,,2.0,Sage,Sage_3,0,0.63729495,0.36270505,1
+161,0,3,"Cribb, Mr. John Hatfield",0,44.0,0,1,371362,16.1,,2.0,Cribb,Cribb_3,0,0.75695,0.24304992,1
+162,1,2,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",1,40.0,0,0,C.A. 33595,15.75,,2.0,Watt,Watt_2,0,0.5112062,0.4887938,0
+163,0,3,"Bengtsson, Mr. John Viktor",0,26.0,0,0,347068,7.775,,2.0,Bengtsson,Bengtsson_3,0,0.74827576,0.25172427,1
+164,0,3,"Calic, Mr. Jovo",0,17.0,0,0,315093,8.6625,,2.0,Calic,Calic_3,0,0.7384289,0.2615711,1
+165,0,3,"Panula, Master. Eino Viljami",0,1.0,4,1,3101295,39.6875,,2.0,Panula,Panula_3,0,0.68693227,0.31306776,1
+167,1,1,"Chibnall, Mrs. (Edith Martha Bowerman)",1,29.69911764705882,0,1,113505,55.0,E33,2.0,Chibnall,Chibnall_1,1,0.38443288,0.6155671,1
+168,0,3,"Skoog, Mrs. William (Anna Bernhardina Karlsson)",1,45.0,1,4,347088,27.9,,2.0,Skoog,Skoog_3,0,0.65023565,0.3497644,1
+170,0,3,"Ling, Mr. Lee",0,28.0,0,0,1601,56.4958,,2.0,Ling,Ling_3,0,0.7130091,0.28699088,1
+171,0,1,"Van der hoef, Mr. Wyckoff",0,61.0,0,0,111240,33.5,B19,2.0,Van der hoef,Van der hoef_1,0,0.64193946,0.35806054,1
+172,0,3,"Rice, Master. Arthur",0,4.0,4,1,382652,29.125,,1.0,Rice,Rice_3,0,0.65795904,0.34204093,1
+173,1,3,"Johnson, Miss. Eleanor Ileen",1,1.0,1,1,347742,11.1333,,2.0,Johnson,Johnson_3,0,0.70584,0.29416007,0
+174,0,3,"Sivola, Mr. Antti Wilhelm",0,21.0,0,0,STON/O 2. 3101280,7.925,,2.0,Sivola,Sivola_3,0,0.74321944,0.2567806,1
+176,0,3,"Klasen, Mr. Klas Albin",0,18.0,1,1,350404,7.8542,,2.0,Klasen,Klasen_3,0,0.74013895,0.25986105,1
+177,0,3,"Lefebre, Master. Henry Forbes",0,29.69911764705882,3,1,4133,25.4667,,2.0,Lefebre,Lefebre_3,0,0.62033963,0.37966034,1
+178,0,1,"Isham, Miss. Ann Elizabeth",1,50.0,0,0,PC 17595,28.7125,C49,0.0,Isham,Isham_1,1,0.38192293,0.61807704,0
+179,0,2,"Hale, Mr. Reginald",0,30.0,0,0,250653,13.0,,2.0,Hale,Hale_2,0,0.6910937,0.3089063,1
+180,0,3,"Leonard, Mr. Lionel",0,36.0,0,0,LINE,0.0,,2.0,Leonard,Leonard_3,0,0.73849636,0.26150367,1
+181,0,3,"Sage, Miss. Constance Gladys",1,29.69911764705882,8,2,CA. 2343,69.55,,2.0,Sage,Sage_3,0,0.63729495,0.36270505,1
+182,0,2,"Pernot, Mr. Rene",0,29.69911764705882,0,0,SC/PARIS 2131,15.05,,0.0,Pernot,Pernot_2,0,0.62875164,0.37124833,1
+183,0,3,"Asplund, Master. Clarence Gustaf Hugo",0,9.0,4,2,347077,31.3875,,2.0,Asplund,Asplund_3,0,0.64223725,0.35776275,1
+184,1,2,"Becker, Master. Richard F",0,1.0,2,1,230136,39.0,F4,2.0,Becker,Becker_2,0,0.54237175,0.4576282,0
+185,1,3,"Kink-Heilmann, Miss. Luise Gretchen",1,4.0,0,2,315153,22.025,,2.0,Kink-Heilmann,Kink-Heilmann_3,0,0.54046166,0.45953834,0
+186,0,1,"Rood, Mr. Hugh Roscoe",0,29.69911764705882,0,0,113767,50.0,A32,2.0,Rood,Rood_1,0,0.5913904,0.40860963,1
+187,1,3,"O'Brien, Mrs. Thomas (Johanna ""Hannah"" Godfrey)",1,29.69911764705882,1,0,370365,15.5,,1.0,O'Brien,O'Brien_3,0,0.6735639,0.32643604,0
+188,1,1,"Romaine, Mr. Charles Hallace (""Mr C Rolmane"")",0,45.0,0,0,111428,26.55,,2.0,Romaine,Romaine_1,0,0.6331398,0.36686024,0
+189,0,3,"Bourke, Mr. John",0,40.0,1,1,364849,15.5,,1.0,Bourke,Bourke_3,0,0.61882836,0.38117164,1
+190,0,3,"Turcin, Mr. Stjepan",0,36.0,0,0,349247,7.8958,,2.0,Turcin,Turcin_3,0,0.7570002,0.24299973,1
+191,1,2,"Pinsky, Mrs. (Rosa)",1,32.0,0,0,234604,13.0,,2.0,Pinsky,Pinsky_2,0,0.504661,0.49533892,0
+192,0,2,"Carbines, Mr. William",0,19.0,0,0,28424,13.0,,2.0,Carbines,Carbines_2,0,0.67802966,0.3219703,1
+194,1,2,"Navratil, Master. Michel M",0,3.0,1,1,230080,26.0,F2,2.0,Navratil,Navratil_2,0,0.6581704,0.34182957,0
+195,1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",1,44.0,0,0,PC 17610,27.7208,B4,0.0,Brown,Brown_1,1,0.37622276,0.6237772,1
+196,1,1,"Lurette, Miss. Elise",1,58.0,0,0,PC 17569,146.5208,B80,0.0,Lurette,Lurette_1,1,0.27397615,0.7260239,1
+198,0,3,"Olsen, Mr. Karl Siegwart Andreas",0,42.0,0,1,4579,8.4042,,2.0,Olsen,Olsen_3,0,0.75095916,0.24904084,1
+200,0,2,"Yrois, Miss. Henriette (""Mrs Harbeck"")",1,24.0,0,0,248747,13.0,,2.0,Yrois,Yrois_2,1,0.49516863,0.5048314,0
+201,0,3,"Vande Walle, Mr. Nestor Cyriel",0,28.0,0,0,345770,9.5,,2.0,Vande Walle,Vande Walle_3,0,0.7488316,0.25116834,1
+202,0,3,"Sage, Mr. Frederick",0,29.69911764705882,8,2,CA. 2343,69.55,,2.0,Sage,Sage_3,0,0.63729495,0.36270505,1
+203,0,3,"Johanson, Mr. Jakob Alfred",0,34.0,0,0,3101264,6.4958,,2.0,Johanson,Johanson_3,0,0.7564033,0.24359672,1
+204,0,3,"Youseff, Mr. Gerious",0,45.5,0,0,2628,7.225,,0.0,Youseff,Youseff_3,0,0.71201015,0.28798985,1
+206,0,3,"Strom, Miss. Telma Matilda",1,2.0,0,1,347054,10.4625,G6,2.0,Strom,Strom_3,0,0.56187767,0.4381223,1
+207,0,3,"Backstrom, Mr. Karl Alfred",0,32.0,1,0,3101278,15.85,,2.0,Backstrom,Backstrom_3,0,0.6781066,0.32189342,1
+208,1,3,"Albimona, Mr. Nassef Cassem",0,26.0,0,0,2699,18.7875,,0.0,Albimona,Albimona_3,0,0.67366195,0.32633802,0
+213,0,3,"Perkin, Mr. John Henry",0,22.0,0,0,A/5 21174,7.25,,2.0,Perkin,Perkin_3,0,0.7447599,0.25524008,1
+215,0,3,"Kiernan, Mr. Philip",0,29.69911764705882,1,0,367229,7.75,,1.0,Kiernan,Kiernan_3,0,0.72480917,0.27519077,1
+217,1,3,"Honkanen, Miss. Eliina",1,27.0,0,0,STON/O2. 3101283,7.925,,2.0,Honkanen,Honkanen_3,0,0.58256286,0.4174371,0
+218,0,2,"Jacobsohn, Mr. Sidney Samuel",0,42.0,1,0,243847,27.0,,2.0,Jacobsohn,Jacobsohn_2,0,0.58998287,0.41001716,1
+220,0,2,"Harris, Mr. Walter",0,30.0,0,0,W/C 14208,10.5,,2.0,Harris,Harris_2,0,0.70862776,0.2913722,1
+221,1,3,"Sunderland, Mr. Victor Francis",0,16.0,0,0,SOTON/OQ 392089,8.05,,2.0,Sunderland,Sunderland_3,0,0.7378225,0.2621775,0
+222,0,2,"Bracken, Mr. James H",0,27.0,0,0,220367,13.0,,2.0,Bracken,Bracken_2,0,0.6877099,0.31229007,1
+223,0,3,"Green, Mr. George Henry",0,51.0,0,0,21440,8.05,,2.0,Green,Green_3,0,0.7675187,0.23248133,1
+224,0,3,"Nenkoff, Mr. Christo",0,29.69911764705882,0,0,349234,7.8958,,2.0,Nenkoff,Nenkoff_3,0,0.75160986,0.24839008,1
+225,1,1,"Hoyt, Mr. Frederick Maxfield",0,38.0,1,0,19943,90.0,C93,2.0,Hoyt,Hoyt_1,1,0.4880209,0.5119791,1
+226,0,3,"Berglund, Mr. Karl Ivar Sven",0,22.0,0,0,PP 4348,9.35,,2.0,Berglund,Berglund_3,0,0.74312866,0.25687134,1
+227,1,2,"Mellors, Mr. William John",0,19.0,0,0,SW/PP 751,10.5,,2.0,Mellors,Mellors_2,0,0.6803793,0.31962073,0
+229,0,2,"Fahlstrom, Mr. Arne Jonas",0,18.0,0,0,236171,13.0,,2.0,Fahlstrom,Fahlstrom_2,0,0.6767682,0.32323182,1
+230,0,3,"Lefebre, Miss. Mathilde",1,29.69911764705882,3,1,4133,25.4667,,2.0,Lefebre,Lefebre_3,0,0.6203396,0.37966034,1
+231,1,1,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",1,35.0,1,0,36973,83.475,C83,2.0,Harris,Harris_1,1,0.46780306,0.532197,1
+233,0,2,"Sjostedt, Mr. Ernst Adolf",0,59.0,0,0,237442,13.5,,2.0,Sjostedt,Sjostedt_2,0,0.71638995,0.28361008,1
+234,1,3,"Asplund, Miss. Lillian Gertrud",1,5.0,4,2,347077,31.3875,,2.0,Asplund,Asplund_3,0,0.64223725,0.35776275,0
+235,0,2,"Leyson, Mr. Robert William Norman",0,24.0,0,0,C.A. 29566,10.5,,2.0,Leyson,Leyson_2,0,0.68650645,0.31349358,1
+237,0,2,"Hold, Mr. Stephen",0,44.0,1,0,26707,26.0,,2.0,Hold,Hold_2,0,0.69312745,0.30687258,1
+238,1,2,"Collyer, Miss. Marjorie ""Lottie""",1,8.0,0,2,C.A. 31921,26.25,,2.0,Collyer,Collyer_2,0,0.5465176,0.45348245,0
+239,0,2,"Pengelly, Mr. Frederick William",0,19.0,0,0,28665,10.5,,2.0,Pengelly,Pengelly_2,0,0.6803793,0.31962073,1
+240,0,2,"Hunt, Mr. George Henry",0,33.0,0,0,SCO/W 1585,12.275,,2.0,Hunt,Hunt_2,0,0.6949863,0.30501375,1
+241,0,3,"Zabour, Miss. Thamine",1,29.69911764705882,1,0,2665,14.4542,,0.0,Zabour,Zabour_3,0,0.5004794,0.4995206,1
+242,1,3,"Murphy, Miss. Katherine ""Kate""",1,29.69911764705882,1,0,367230,15.5,,1.0,Murphy,Murphy_3,0,0.5426218,0.45737818,0
+243,0,2,"Coleridge, Mr. Reginald Charles",0,29.0,0,0,W./C. 14263,10.5,,2.0,Coleridge,Coleridge_2,0,0.6922913,0.30770868,1
+244,0,3,"Maenpaa, Mr. Matti Alexanteri",0,22.0,0,0,STON/O 2. 3101275,7.125,,2.0,Maenpaa,Maenpaa_3,0,0.74485683,0.2551432,1
+246,0,1,"Minahan, Dr. William Edward",0,44.0,2,0,19928,90.0,C78,1.0,Minahan,Minahan_1,1,0.42923462,0.57076544,0
+247,0,3,"Lindahl, Miss. Agda Thorilda Viktoria",1,25.0,0,0,347071,7.775,,2.0,Lindahl,Lindahl_3,0,0.5803792,0.41962087,1
+248,1,2,"Hamalainen, Mrs. William (Anna)",1,24.0,0,2,250649,14.5,,2.0,Hamalainen,Hamalainen_2,0,0.5817541,0.4182459,0
+249,1,1,"Beckwith, Mr. Richard Leonard",0,37.0,1,1,11751,52.5542,D35,2.0,Beckwith,Beckwith_1,0,0.5043283,0.49567172,0
+250,0,2,"Carter, Rev. Ernest Courtenay",0,54.0,1,0,244252,26.0,,2.0,Carter,Carter_2,0,0.6101015,0.3898985,1
+252,0,3,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",1,29.0,1,1,347054,10.4625,G6,2.0,Strom,Strom_3,0,0.56187767,0.4381223,1
+253,0,1,"Stead, Mr. William Thomas",0,62.0,0,0,113514,26.55,C87,2.0,Stead,Stead_1,0,0.64980495,0.35019508,1
+254,0,3,"Lobb, Mr. William Arthur",0,30.0,1,0,A/5. 3336,16.1,,2.0,Lobb,Lobb_3,0,0.6731287,0.3268713,1
+256,1,3,"Touma, Mrs. Darwis (Hanne Youssef Razi)",1,29.0,0,2,2650,15.2458,,0.0,Touma,Touma_3,0,0.508256,0.49174395,0
+257,1,1,"Thorne, Mrs. Gertrude Maybelle",1,29.69911764705882,0,0,PC 17585,79.2,,0.0,Thorne,Thorne_1,1,0.31331173,0.6866883,1
+258,1,1,"Cherry, Miss. Gladys",1,30.0,0,0,110152,86.5,B77,2.0,Cherry,Cherry_1,1,0.3547571,0.64524287,1
+259,1,1,"Ward, Miss. Anna",1,35.0,0,0,PC 17755,512.3292,,0.0,Ward,Ward_1,1,0.19608116,0.8039189,1
+260,1,2,"Parrish, Mrs. (Lutie Davis)",1,50.0,0,1,230433,26.0,,2.0,Parrish,Parrish_2,1,0.49663982,0.50336015,1
+261,0,3,"Smith, Mr. Thomas",0,29.69911764705882,0,0,384461,7.75,,1.0,Smith,Smith_3,0,0.72480917,0.27519077,1
+262,1,3,"Asplund, Master. Edvin Rojj Felix",0,3.0,4,2,347077,31.3875,,2.0,Asplund,Asplund_3,0,0.64223725,0.35776275,0
+263,0,1,"Taussig, Mr. Emil",0,52.0,1,1,110413,79.65,E67,2.0,Taussig,Taussig_1,1,0.43382668,0.5661734,0
+264,0,1,"Harrison, Mr. William",0,40.0,0,0,112059,0.0,B94,2.0,Harrison,Harrison_1,0,0.6549285,0.3450715,1
+265,0,3,"Henry, Miss. Delia",1,29.69911764705882,0,0,382649,7.75,,1.0,Henry,Henry_3,0,0.5507948,0.44920516,1
+266,0,2,"Reeves, Mr. David",0,36.0,0,0,C.A. 17248,10.5,,2.0,Reeves,Reeves_2,0,0.6996724,0.30032763,1
+268,1,3,"Persson, Mr. Ernst Ulrik",0,25.0,1,0,347083,7.775,,2.0,Persson,Persson_3,0,0.7473163,0.25268373,0
+269,1,1,"Graham, Mrs. William Thompson (Edith Junkins)",1,58.0,0,1,PC 17582,153.4625,C125,2.0,Graham,Graham_1,1,0.38543588,0.6145642,1
+270,1,1,"Bissette, Miss. Amelia",1,35.0,0,0,PC 17760,135.6333,C99,2.0,Bissette,Bissette_1,1,0.34047946,0.65952057,1
+271,0,1,"Cairns, Mr. Alexander",0,29.69911764705882,0,0,113798,31.0,,2.0,Cairns,Cairns_1,1,0.4826337,0.5173663,0
+272,1,3,"Tornquist, Mr. William Henry",0,25.0,0,0,LINE,0.0,,2.0,Tornquist,Tornquist_3,0,0.73849636,0.2615037,0
+273,1,2,"Mellinger, Mrs. (Elizabeth Anne Maidment)",1,41.0,0,1,250644,19.5,,2.0,Mellinger,Mellinger_2,1,0.49125287,0.5087471,1
+274,0,1,"Natsch, Mr. Charles H",0,37.0,0,1,PC 17596,29.7,C118,0.0,Natsch,Natsch_1,0,0.56161875,0.4383813,1
+275,1,3,"Healy, Miss. Hanora ""Nora""",1,29.69911764705882,0,0,370375,7.75,,1.0,Healy,Healy_3,0,0.5507948,0.44920516,0
+277,0,3,"Lindblom, Miss. Augusta Charlotta",1,45.0,0,0,347073,7.75,,2.0,Lindblom,Lindblom_3,0,0.60276777,0.39723223,1
+278,0,2,"Parkes, Mr. Francis ""Frank""",0,29.69911764705882,0,0,239853,0.0,,2.0,Parkes,Parkes_2,0,0.7026261,0.29737395,1
+279,0,3,"Rice, Master. Eric",0,7.0,4,1,382652,29.125,,1.0,Rice,Rice_3,0,0.65795904,0.34204096,1
+280,1,3,"Abbott, Mrs. Stanton (Rosa Hunt)",1,35.0,1,1,C.A. 2673,20.25,,2.0,Abbott,Abbott_3,0,0.66739196,0.332608,0
+283,0,3,"de Pelsmaeker, Mr. Alfons",0,16.0,0,0,345778,9.5,,2.0,de Pelsmaeker,de Pelsmaeker_3,0,0.73667693,0.26332307,1
+284,1,3,"Dorking, Mr. Edward Arthur",0,19.0,0,0,A/5. 10482,8.05,,2.0,Dorking,Dorking_3,0,0.7410452,0.25895482,0
+285,0,1,"Smith, Mr. Richard William",0,29.69911764705882,0,0,113056,26.0,A19,2.0,Smith,Smith_1,0,0.59900117,0.4009988,1
+286,0,3,"Stankovic, Mr. Ivan",0,33.0,0,0,349239,8.6625,,0.0,Stankovic,Stankovic_3,0,0.69920063,0.30079937,1
+288,0,3,"Naidenoff, Mr. Penko",0,22.0,0,0,349206,7.8958,,2.0,Naidenoff,Naidenoff_3,0,0.74425894,0.25574106,1
+289,1,2,"Hosono, Mr. Masabumi",0,42.0,0,0,237798,13.0,,2.0,Hosono,Hosono_2,0,0.70311123,0.29688877,0
+290,1,3,"Connolly, Miss. Kate",1,22.0,0,0,370373,7.75,,1.0,Connolly,Connolly_3,0,0.5414178,0.45858222,0
+294,0,3,"Haas, Miss. Aloisia",1,24.0,0,0,349236,8.85,,2.0,Haas,Haas_3,0,0.57808566,0.42191434,1
+296,0,1,"Lewy, Mr. Ervin G",0,29.69911764705882,0,0,PC 17612,27.7208,,0.0,Lewy,Lewy_1,0,0.5549584,0.44504157,1
+298,0,1,"Allison, Miss. Helen Loraine",1,2.0,1,2,113781,151.55,C22 C26,2.0,Allison,Allison_1,1,0.33053836,0.6694616,0
+299,1,1,"Saalfeld, Mr. Adolphe",0,29.69911764705882,0,0,19988,30.5,C106,2.0,Saalfeld,Saalfeld_1,0,0.6119653,0.3880347,0
+302,1,3,"McCoy, Mr. Bernard",0,29.69911764705882,2,0,367226,23.25,,1.0,McCoy,McCoy_3,0,0.6355215,0.36447853,0
+303,0,3,"Johnson, Mr. William Cahoone Jr",0,19.0,0,0,LINE,0.0,,2.0,Johnson,Johnson_3,0,0.7198647,0.28013527,1
+304,1,2,"Keane, Miss. Nora A",1,29.69911764705882,0,0,226593,12.35,E101,1.0,Keane,Keane_2,1,0.4916513,0.5083487,1
+305,0,3,"Williams, Mr. Howard Hugh ""Harry""",0,29.69911764705882,0,0,A/5 2466,8.05,,2.0,Williams,Williams_3,0,0.74607515,0.2539248,1
+306,1,1,"Allison, Master. Hudson Trevor",0,0.92,1,2,113781,151.55,C22 C26,2.0,Allison,Allison_1,1,0.33053833,0.6694616,1
+308,1,1,"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",1,17.0,1,0,PC 17758,108.9,C65,0.0,Penasco y Castellana,Penasco y Castellana_1,1,0.3626984,0.63730156,1
+309,0,2,"Abelson, Mr. Samuel",0,30.0,1,0,P/PP 3381,24.0,,0.0,Abelson,Abelson_2,0,0.5232826,0.47671744,1
+311,1,1,"Hays, Miss. Margaret Bechstein",1,24.0,0,0,11767,83.1583,C54,0.0,Hays,Hays_1,1,0.3327375,0.6672625,1
+314,0,3,"Hendekovic, Mr. Ignjac",0,28.0,0,0,349243,7.8958,,2.0,Hendekovic,Hendekovic_3,0,0.7500593,0.24994062,1
+315,0,2,"Hart, Mr. Benjamin",0,43.0,1,1,F.C.C. 13529,26.25,,2.0,Hart,Hart_2,0,0.55579776,0.44420218,1
+316,1,3,"Nilsson, Miss. Helmina Josefina",1,26.0,0,0,347470,7.8542,,2.0,Nilsson,Nilsson_3,0,0.58146715,0.41853285,0
+317,1,2,"Kantor, Mrs. Sinai (Miriam Sternin)",1,24.0,1,0,244367,26.0,,2.0,Kantor,Kantor_2,0,0.5868464,0.4131536,0
+318,0,2,"Moraweck, Dr. Ernest",0,54.0,0,0,29011,14.0,,2.0,Moraweck,Moraweck_2,0,0.71221584,0.28778413,1
+319,1,1,"Wick, Miss. Mary Natalie",1,31.0,0,2,36928,164.8667,C7,2.0,Wick,Wick_1,1,0.30132502,0.698675,1
+321,0,3,"Dennis, Mr. Samuel",0,22.0,0,0,A/5 21172,7.25,,2.0,Dennis,Dennis_3,0,0.7447599,0.25524008,1
+323,1,2,"Slayter, Miss. Hilda Mary",1,30.0,0,0,234818,12.35,,1.0,Slayter,Slayter_2,1,0.4693439,0.53065616,1
+325,0,3,"Sage, Mr. George John Jr",0,29.69911764705882,8,2,CA. 2343,69.55,,2.0,Sage,Sage_3,0,0.63729495,0.36270505,1
+326,1,1,"Young, Miss. Marie Grice",1,36.0,0,0,PC 17760,135.6333,C32,0.0,Young,Young_1,1,0.34047946,0.65952057,1
+327,0,3,"Nysveen, Mr. Johan Hansen",0,61.0,0,0,345364,6.2375,,2.0,Nysveen,Nysveen_3,0,0.7745241,0.22547588,1
+329,1,3,"Goldsmith, Mrs. Frank John (Emily Alice Brown)",1,31.0,1,1,363291,20.525,,2.0,Goldsmith,Goldsmith_3,0,0.6919919,0.30800804,0
+330,1,1,"Hippach, Miss. Jean Gertrude",1,16.0,0,1,111361,57.9792,B18,0.0,Hippach,Hippach_1,1,0.3318612,0.66813886,1
+331,1,3,"McCoy, Miss. Agnes",1,29.69911764705882,2,0,367226,23.25,,1.0,McCoy,McCoy_3,0,0.6355215,0.36447853,0
+332,0,1,"Partner, Mr. Austen",0,45.5,0,0,113043,28.5,C124,2.0,Partner,Partner_1,0,0.6240575,0.37594253,1
+333,0,1,"Graham, Mr. George Edward",0,38.0,0,1,PC 17582,153.4625,C91,2.0,Graham,Graham_1,1,0.38543588,0.6145642,0
+335,1,1,"Frauenthal, Mrs. Henry William (Clara Heinsheimer)",1,29.69911764705882,1,0,PC 17611,133.65,,2.0,Frauenthal,Frauenthal_1,1,0.41736042,0.5826396,1
+336,0,3,"Denkoff, Mr. Mitto",0,29.69911764705882,0,0,349225,7.8958,,2.0,Denkoff,Denkoff_3,0,0.75160986,0.24839008,1
+337,0,1,"Pears, Mr. Thomas Clinton",0,29.0,1,0,113776,66.6,C2,2.0,Pears,Pears_1,1,0.46891356,0.53108644,0
+338,1,1,"Burns, Miss. Elizabeth Margaret",1,41.0,0,0,16966,134.5,E40,0.0,Burns,Burns_1,1,0.27991194,0.72008806,1
+340,0,1,"Blackwell, Mr. Stephen Weart",0,45.0,0,0,113784,35.5,T,2.0,Blackwell,Blackwell_1,0,0.6238852,0.3761148,1
+341,1,2,"Navratil, Master. Edmond Roger",0,2.0,1,1,230080,26.0,F2,2.0,Navratil,Navratil_2,0,0.6581704,0.34182963,0
+342,1,1,"Fortune, Miss. Alice Elizabeth",1,24.0,3,2,19950,263.0,C23 C25 C27,2.0,Fortune,Fortune_1,1,0.30714813,0.69285184,1
+344,0,2,"Sedgwick, Mr. Charles Frederick Waddington",0,25.0,0,0,244361,13.0,,2.0,Sedgwick,Sedgwick_2,0,0.6853679,0.31463212,1
+346,1,2,"Brown, Miss. Amelia ""Mildred""",1,24.0,0,0,248733,13.0,F33,2.0,Brown,Brown_2,0,0.53434515,0.4656548,0
+347,1,2,"Smith, Miss. Marion Elsie",1,40.0,0,0,31418,13.0,,2.0,Smith,Smith_2,0,0.5142727,0.4857273,0
+348,1,3,"Davison, Mrs. Thomas Henry (Mary E Finck)",1,29.69911764705882,1,0,386525,16.1,,2.0,Davison,Davison_3,0,0.5772138,0.42278618,0
+349,1,3,"Coutts, Master. William Loch ""William""",0,3.0,1,1,C.A. 37671,15.9,,2.0,Coutts,Coutts_3,0,0.71980256,0.28019747,0
+350,0,3,"Dimic, Mr. Jovan",0,42.0,0,0,315088,8.6625,,2.0,Dimic,Dimic_3,0,0.76103824,0.2389618,1
+352,0,1,"Williams-Lambert, Mr. Fletcher Fellows",0,29.69911764705882,0,0,113510,35.0,C128,2.0,Williams-Lambert,Williams-Lambert_1,0,0.60723543,0.39276454,1
+353,0,3,"Elias, Mr. Tannous",0,15.0,1,1,2695,7.2292,,0.0,Elias,Elias_3,0,0.68651223,0.31348786,1
+354,0,3,"Arnold-Franchi, Mr. Josef",0,25.0,1,0,349237,17.8,,2.0,Arnold-Franchi,Arnold-Franchi_3,0,0.66407156,0.33592844,1
+355,0,3,"Yousif, Mr. Wazli",0,29.69911764705882,0,0,2647,7.225,,0.0,Yousif,Yousif_3,0,0.69698656,0.3030135,1
+356,0,3,"Vanden Steen, Mr. Leo Peter",0,28.0,0,0,345783,9.5,,2.0,Vanden Steen,Vanden Steen_3,0,0.7488316,0.25116834,1
+357,1,1,"Bowerman, Miss. Elsie Edith",1,22.0,0,1,113505,55.0,E33,2.0,Bowerman,Bowerman_1,1,0.38443288,0.6155671,1
+359,1,3,"McGovern, Miss. Mary",1,29.69911764705882,0,0,330931,7.8792,,1.0,McGovern,McGovern_3,0,0.55065805,0.44934198,0
+362,0,2,"del Carlo, Mr. Sebastiano",0,29.0,1,0,SC/PARIS 2167,27.7208,,0.0,del Carlo,del Carlo_2,0,0.6151307,0.38486934,1
+365,0,3,"O'Brien, Mr. Thomas",0,29.69911764705882,1,0,370365,15.5,,1.0,O'Brien,O'Brien_3,0,0.6735639,0.32643604,1
+366,0,3,"Adahl, Mr. Mauritz Nils Martin",0,30.0,0,0,C 7076,7.25,,2.0,Adahl,Adahl_3,0,0.7523707,0.24762927,1
+367,1,1,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",1,60.0,1,0,110813,75.25,D37,0.0,Warren,Warren_1,1,0.34770808,0.65229195,1
+368,1,3,"Moussa, Mrs. (Mantoura Boulos)",1,29.69911764705882,0,0,2626,7.2292,,0.0,Moussa,Moussa_3,0,0.51753926,0.48246065,0
+369,1,3,"Jermyn, Miss. Annie",1,29.69911764705882,0,0,14313,7.75,,1.0,Jermyn,Jermyn_3,0,0.5507948,0.44920516,0
+370,1,1,"Aubart, Mme. Leontine Pauline",1,24.0,0,0,PC 17477,69.3,B35,0.0,Aubart,Aubart_1,1,0.31620294,0.68379706,1
+371,1,1,"Harder, Mr. George Achilles",0,25.0,1,0,11765,55.4417,E50,0.0,Harder,Harder_1,0,0.5197966,0.48020342,0
+372,0,3,"Wiklund, Mr. Jakob Alfred",0,18.0,1,0,3101267,6.4958,,2.0,Wiklund,Wiklund_3,0,0.7412032,0.25879678,1
+373,0,3,"Beavan, Mr. William Thomas",0,19.0,0,0,323951,8.05,,2.0,Beavan,Beavan_3,0,0.7410452,0.25895482,1
+374,0,1,"Ringhini, Mr. Sante",0,22.0,0,0,PC 17760,135.6333,,0.0,Ringhini,Ringhini_1,1,0.34047946,0.65952057,0
+375,0,3,"Palsson, Miss. Stina Viola",1,3.0,3,1,349909,21.075,,2.0,Palsson,Palsson_3,0,0.6019323,0.39806765,1
+377,1,3,"Landergren, Miss. Aurora Adelia",1,22.0,0,0,C 7077,7.25,,2.0,Landergren,Landergren_3,0,0.5774088,0.42259124,0
+378,0,1,"Widener, Mr. Harry Elkins",0,27.0,0,2,113503,211.5,C82,0.0,Widener,Widener_1,1,0.37633464,0.6236654,0
+379,0,3,"Betros, Mr. Tannous",0,20.0,0,0,2648,4.0125,,0.0,Betros,Betros_3,0,0.6887417,0.31125826,1
+380,0,3,"Gustafsson, Mr. Karl Gideon",0,19.0,0,0,347069,7.775,,2.0,Gustafsson,Gustafsson_3,0,0.7472169,0.25278312,1
+381,1,1,"Bidois, Miss. Rosalie",1,42.0,0,0,PC 17757,227.525,,0.0,Bidois,Bidois_1,1,0.24900368,0.75099635,1
+382,1,3,"Nakid, Miss. Maria (""Mary"")",1,1.0,0,2,2653,15.7417,,0.0,Nakid,Nakid_3,0,0.58353627,0.41646373,0
+383,0,3,"Tikkanen, Mr. Juho",0,32.0,0,0,STON/O 2. 3101293,7.925,,2.0,Tikkanen,Tikkanen_3,0,0.75362283,0.24637718,1
+384,1,1,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",1,35.0,1,0,113789,52.0,,2.0,Holverson,Holverson_1,1,0.49995354,0.50004643,1
+385,0,3,"Plotcharsky, Mr. Vasil",0,29.69911764705882,0,0,349227,7.8958,,2.0,Plotcharsky,Plotcharsky_3,0,0.75160986,0.24839008,1
+386,0,2,"Davies, Mr. Charles Henry",0,18.0,0,0,S.O.C. 14879,73.5,,2.0,Davies,Davies_2,0,0.6274892,0.37251076,1
+387,0,3,"Goodwin, Master. Sidney Leonard",0,1.0,5,2,CA 2144,46.9,,2.0,Goodwin,Goodwin_3,0,0.65810955,0.34189042,1
+388,1,2,"Buss, Miss. Kate",1,36.0,0,0,27849,13.0,,2.0,Buss,Buss_2,0,0.50945,0.49054995,0
+390,1,2,"Lehmann, Miss. Bertha",1,17.0,0,0,SC 1748,12.0,,0.0,Lehmann,Lehmann_2,1,0.4235928,0.5764072,1
+391,1,1,"Carter, Mr. William Ernest",0,36.0,1,2,113760,120.0,B96 B98,2.0,Carter,Carter_1,1,0.41425818,0.5857418,1
+392,1,3,"Jansson, Mr. Carl Olof",0,21.0,0,0,350034,7.7958,,2.0,Jansson,Jansson_3,0,0.7433199,0.25668004,0
+393,0,3,"Gustafsson, Mr. Johan Birger",0,28.0,2,0,3101277,7.925,,2.0,Gustafsson,Gustafsson_3,0,0.7472169,0.25278312,1
+394,1,1,"Newell, Miss. Marjorie",1,23.0,1,0,35273,113.275,D36,0.0,Newell,Newell_1,1,0.34797192,0.652028,1
+395,1,3,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",1,24.0,0,2,PP 9549,16.7,G6,2.0,Sandstrom,Sandstrom_3,0,0.56187767,0.4381223,0
+396,0,3,"Johansson, Mr. Erik",0,22.0,0,0,350052,7.7958,,2.0,Johansson,Johansson_3,0,0.75050366,0.24949636,1
+398,0,2,"McKane, Mr. Peter David",0,46.0,0,0,28403,26.0,,2.0,McKane,McKane_2,0,0.6983465,0.30165344,1
+400,1,2,"Trout, Mrs. William H (Jessie L)",1,28.0,0,0,240929,12.65,,2.0,Trout,Trout_2,0,0.5002877,0.49971226,0
+401,1,3,"Niskanen, Mr. Juha",0,39.0,0,0,STON/O 2. 3101289,7.925,,2.0,Niskanen,Niskanen_3,0,0.75934243,0.2406575,0
+402,0,3,"Adams, Mr. John",0,26.0,0,0,341826,8.05,,2.0,Adams,Adams_3,0,0.74806446,0.2519355,1
+403,0,3,"Jussila, Miss. Mari Aina",1,21.0,1,0,4137,9.825,,2.0,Jussila,Jussila_3,0,0.64587164,0.35412833,1
+404,0,3,"Hakkarainen, Mr. Pekka Pietari",0,28.0,1,0,STON/O2. 3101279,15.85,,2.0,Hakkarainen,Hakkarainen_3,0,0.6712189,0.32878116,1
+405,0,3,"Oreskovic, Miss. Marija",1,20.0,0,0,315096,8.6625,,2.0,Oreskovic,Oreskovic_3,0,0.671228,0.328772,1
+406,0,2,"Gale, Mr. Shadrach",0,34.0,1,0,28664,21.0,,2.0,Gale,Gale_2,0,0.6879899,0.3120101,1
+407,0,3,"Widegren, Mr. Carl/Charles Peter",0,51.0,0,0,347064,7.75,,2.0,Widegren,Widegren_3,0,0.7677354,0.2322646,1
+408,1,2,"Richards, Master. William Rowe",0,3.0,1,1,29106,18.75,,2.0,Richards,Richards_2,0,0.60395813,0.39604187,0
+410,0,3,"Lefebre, Miss. Ida",1,29.69911764705882,3,1,4133,25.4667,,2.0,Lefebre,Lefebre_3,0,0.6203396,0.37966034,1
+411,0,3,"Sdycoff, Mr. Todor",0,29.69911764705882,0,0,349222,7.8958,,2.0,Sdycoff,Sdycoff_3,0,0.75160986,0.24839008,1
+412,0,3,"Hart, Mr. Henry",0,29.69911764705882,0,0,394140,6.8583,,1.0,Hart,Hart_3,0,0.72553295,0.2744671,1
+413,1,1,"Minahan, Miss. Daisy E",1,33.0,1,0,19928,90.0,C78,1.0,Minahan,Minahan_1,1,0.42923462,0.57076544,1
+414,0,2,"Cunningham, Mr. Alfred Fleming",0,29.69911764705882,0,0,239853,0.0,,2.0,Cunningham,Cunningham_2,0,0.7026261,0.29737395,1
+415,1,3,"Sundman, Mr. Johan Julian",0,44.0,0,0,STON/O 2. 3101269,7.925,,2.0,Sundman,Sundman_3,0,0.7630092,0.23699075,0
+416,0,3,"Meek, Mrs. Thomas (Annie Louise Rowley)",1,29.69911764705882,0,0,343095,8.05,,2.0,Meek,Meek_3,0,0.5855775,0.41442248,1
+419,0,2,"Matthews, Mr. William John",0,30.0,0,0,28228,13.0,,2.0,Matthews,Matthews_2,0,0.6910937,0.3089063,1
+420,0,3,"Van Impe, Miss. Catharina",1,10.0,0,2,345773,24.15,,2.0,Van Impe,Van Impe_3,0,0.63170123,0.3682988,1
+421,0,3,"Gheorgheff, Mr. Stanio",0,29.69911764705882,0,0,349254,7.8958,,0.0,Gheorgheff,Gheorgheff_3,0,0.6964108,0.30358925,1
+422,0,3,"Charters, Mr. David",0,21.0,0,0,A/5. 13032,7.7333,,1.0,Charters,Charters_3,0,0.71570534,0.2842947,1
+424,0,3,"Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)",1,28.0,1,1,347080,14.4,,2.0,Danbom,Danbom_3,0,0.67765325,0.32234675,1
+425,0,3,"Rosblom, Mr. Viktor Richard",0,18.0,1,1,370129,20.2125,,2.0,Rosblom,Rosblom_3,0,0.6717322,0.32826778,1
+426,0,3,"Wiseman, Mr. Phillippe",0,29.69911764705882,0,0,A/4. 34244,7.25,,2.0,Wiseman,Wiseman_3,0,0.75210065,0.24789932,1
+428,1,2,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",1,19.0,0,0,250655,26.0,,2.0,Phillips,Phillips_2,0,0.58618397,0.41381598,0
+429,0,3,"Flynn, Mr. James",0,29.69911764705882,0,0,364851,7.75,,1.0,Flynn,Flynn_3,0,0.725134,0.27486598,1
+430,1,3,"Pickard, Mr. Berk (Berk Trembisky)",0,32.0,0,0,SOTON/O.Q. 392078,8.05,E10,2.0,Pickard,Pickard_3,0,0.75352836,0.24647166,0
+431,1,1,"Bjornstrom-Steffansson, Mr. Mauritz Hakan",0,28.0,0,0,110564,26.55,C52,2.0,Bjornstrom-Steffansson,Bjornstrom-Steffansson_1,0,0.6104066,0.38959345,0
+432,1,3,"Thorneycroft, Mrs. Percival (Florence Kate White)",1,29.69911764705882,1,0,376564,16.1,,2.0,Thorneycroft,Thorneycroft_3,0,0.67505556,0.3249445,0
+433,1,2,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",1,42.0,1,0,SC/AH 3085,26.0,,2.0,Louch,Louch_2,0,0.5022737,0.49772635,0
+435,0,1,"Silvey, Mr. William Baird",0,50.0,1,0,13507,55.9,E44,2.0,Silvey,Silvey_1,0,0.50266707,0.49733284,1
+436,1,1,"Carter, Miss. Lucile Polk",1,14.0,1,2,113760,120.0,B96 B98,2.0,Carter,Carter_1,1,0.41425818,0.5857418,1
+437,0,3,"Ford, Miss. Doolina Margaret ""Daisy""",1,21.0,2,2,W./C. 6608,34.375,,2.0,Ford,Ford_3,0,0.6041558,0.39584425,1
+438,1,2,"Richards, Mrs. Sidney (Emily Hocking)",1,24.0,2,3,29106,18.75,,2.0,Richards,Richards_2,0,0.60395813,0.39604187,0
+439,0,1,"Fortune, Mr. Mark",0,64.0,1,4,19950,263.0,C23 C25 C27,2.0,Fortune,Fortune_1,1,0.30714813,0.69285184,0
+441,1,2,"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",1,45.0,1,1,F.C.C. 13529,26.25,,2.0,Hart,Hart_2,0,0.5557978,0.44420218,0
+442,0,3,"Hampe, Mr. Leon",0,20.0,0,0,345769,9.5,,2.0,Hampe,Hampe_3,0,0.7409575,0.25904256,1
+444,1,2,"Reynaldo, Ms. Encarnacion",1,28.0,0,0,230434,13.0,,2.0,Reynaldo,Reynaldo_2,1,0.4999009,0.5000991,1
+445,1,3,"Johannesen-Bratthammer, Mr. Bernt",0,29.69911764705882,0,0,65306,8.1125,,2.0,Johannesen-Bratthammer,Johannesen-Bratthammer_3,0,0.75144506,0.24855492,0
+446,1,1,"Dodge, Master. Washington",0,4.0,0,2,33638,81.8583,A34,2.0,Dodge,Dodge_1,0,0.5253832,0.4746168,0
+450,1,1,"Peuchen, Major. Arthur Godfrey",0,52.0,0,0,113786,30.5,C104,2.0,Peuchen,Peuchen_1,0,0.636281,0.363719,0
+451,0,2,"West, Mr. Edwy Arthur",0,36.0,1,2,C.A. 34651,27.75,,2.0,West,West_2,0,0.54600966,0.45399034,1
+452,0,3,"Hagland, Mr. Ingvald Olai Olsen",0,29.69911764705882,1,0,65303,19.9667,,2.0,Hagland,Hagland_3,0,0.7423165,0.25768352,1
+453,0,1,"Foreman, Mr. Benjamin Laventall",0,30.0,0,0,113051,27.75,C111,0.0,Foreman,Foreman_1,0,0.55529934,0.44470072,1
+454,1,1,"Goldenberg, Mr. Samuel L",0,49.0,1,0,17453,89.1042,C92,0.0,Goldenberg,Goldenberg_1,1,0.4034838,0.5965162,1
+455,0,3,"Peduzzi, Mr. Joseph",0,29.69911764705882,0,0,A/5 2817,8.05,,2.0,Peduzzi,Peduzzi_3,0,0.7514926,0.24850735,1
+456,1,3,"Jalsevac, Mr. Ivan",0,29.0,0,0,349240,7.8958,,0.0,Jalsevac,Jalsevac_3,0,0.6956603,0.30433968,0
+457,0,1,"Millet, Mr. Francis Davis",0,65.0,0,0,13509,26.55,E38,2.0,Millet,Millet_1,0,0.65247726,0.34752277,1
+459,1,2,"Toomey, Miss. Ellen",1,50.0,0,0,F.C.C. 13531,10.5,,2.0,Toomey,Toomey_2,0,0.5292111,0.47078887,0
+460,0,3,"O'Connor, Mr. Maurice",0,29.69911764705882,0,0,371060,7.75,,1.0,O'Connor,O'Connor_3,0,0.72480917,0.27519077,1
+461,1,1,"Anderson, Mr. Harry",0,48.0,0,0,19952,26.55,E12,2.0,Anderson,Anderson_1,0,0.6362606,0.36373934,0
+462,0,3,"Morley, Mr. William",0,34.0,0,0,364506,8.05,,2.0,Morley,Morley_3,0,0.7552356,0.24476443,1
+464,0,2,"Milling, Mr. Jacob Christian",0,48.0,0,0,234360,13.0,,2.0,Milling,Milling_2,0,0.70829344,0.2917066,1
+465,0,3,"Maisner, Mr. Simon",0,29.69911764705882,0,0,A/S 2816,8.05,,2.0,Maisner,Maisner_3,0,0.7514926,0.24850735,1
+467,0,2,"Campbell, Mr. William",0,29.69911764705882,0,0,239853,0.0,,2.0,Campbell,Campbell_2,0,0.7026261,0.29737395,1
+468,0,1,"Smart, Mr. John Montgomery",0,56.0,0,0,113792,26.55,,2.0,Smart,Smart_1,0,0.6442177,0.3557823,1
+469,0,3,"Scanlan, Mr. James",0,29.69911764705882,0,0,36209,7.725,,1.0,Scanlan,Scanlan_3,0,0.7248295,0.2751705,1
+470,1,3,"Baclini, Miss. Helene Barbara",1,0.75,2,1,2666,19.2583,,0.0,Baclini,Baclini_3,1,0.47753352,0.5224665,1
+471,0,3,"Keefe, Mr. Arthur",0,29.69911764705882,0,0,323592,7.25,,2.0,Keefe,Keefe_3,0,0.75210065,0.24789932,1
+472,0,3,"Cacic, Mr. Luka",0,38.0,0,0,315089,8.6625,,2.0,Cacic,Cacic_3,0,0.6856948,0.31430522,1
+473,1,2,"West, Mrs. Edwy Arthur (Ada Mary Worth)",1,33.0,1,2,C.A. 34651,27.75,,2.0,West,West_2,0,0.5460096,0.4539903,0
+474,1,2,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",1,23.0,0,0,SC/AH Basle 541,13.7917,D,0.0,Jerwan,Jerwan_2,0,0.52562827,0.47437176,0
+475,0,3,"Strandberg, Miss. Ida Sofia",1,22.0,0,0,7553,9.8375,,2.0,Strandberg,Strandberg_3,0,0.5747067,0.4252934,1
+476,0,1,"Clifford, Mr. George Quincy",0,29.69911764705882,0,0,110465,52.0,A14,2.0,Clifford,Clifford_1,0,0.59911406,0.4008859,1
+477,0,2,"Renouf, Mr. Peter Henry",0,34.0,1,0,31027,21.0,,2.0,Renouf,Renouf_2,0,0.59623194,0.4037681,1
+479,0,3,"Karlsson, Mr. Nils August",0,22.0,0,0,350060,7.5208,,2.0,Karlsson,Karlsson_3,0,0.7445499,0.2554501,1
+480,1,3,"Hirvonen, Miss. Hildur E",1,2.0,0,1,3101298,12.2875,,2.0,Hirvonen,Hirvonen_3,0,0.5479074,0.45209256,0
+481,0,3,"Goodwin, Master. Harold Victor",0,9.0,5,2,CA 2144,46.9,,2.0,Goodwin,Goodwin_3,0,0.65810955,0.34189042,1
+483,0,3,"Rouse, Mr. Richard Henry",0,50.0,0,0,A/5 3594,8.05,,2.0,Rouse,Rouse_3,0,0.7668956,0.2331044,1
+484,1,3,"Turkula, Mrs. (Hedwig)",1,63.0,0,0,4134,9.5875,,2.0,Turkula,Turkula_3,0,0.6184379,0.38156208,0
+485,1,1,"Bishop, Mr. Dickinson H",0,25.0,1,0,11967,91.0792,B49,0.0,Bishop,Bishop_1,1,0.38325807,0.61674196,1
+487,1,1,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",1,35.0,1,0,19943,90.0,C93,2.0,Hoyt,Hoyt_1,1,0.48802087,0.5119791,1
+488,0,1,"Kent, Mr. Edward Austin",0,58.0,0,0,11771,29.7,B37,0.0,Kent,Kent_1,0,0.5847612,0.4152387,1
+489,0,3,"Somerton, Mr. Francis William",0,30.0,0,0,A.5. 18509,8.05,,2.0,Somerton,Somerton_3,0,0.75176316,0.2482368,1
+490,1,3,"Coutts, Master. Eden Leslie ""Neville""",0,9.0,1,1,C.A. 37671,15.9,,2.0,Coutts,Coutts_3,0,0.71980256,0.28019747,0
+491,0,3,"Hagland, Mr. Konrad Mathias Reiersen",0,29.69911764705882,1,0,65304,19.9667,,2.0,Hagland,Hagland_3,0,0.7423165,0.25768352,1
+492,0,3,"Windelov, Mr. Einar",0,21.0,0,0,SOTON/OQ 3101317,7.25,,2.0,Windelov,Windelov_3,0,0.74374443,0.25625557,1
+493,0,1,"Molson, Mr. Harry Markland",0,55.0,0,0,113787,30.5,C30,2.0,Molson,Molson_1,0,0.6392518,0.3607482,1
+496,0,3,"Yousseff, Mr. Gerious",0,29.69911764705882,0,0,2627,14.4583,,0.0,Yousseff,Yousseff_3,0,0.61991966,0.38008028,1
+497,1,1,"Eustis, Miss. Elizabeth Mussey",1,54.0,1,0,36947,78.2667,D20,0.0,Eustis,Eustis_1,1,0.3376264,0.6623736,1
+498,0,3,"Shellard, Mr. Frederick William",0,29.69911764705882,0,0,C.A. 6212,15.1,,2.0,Shellard,Shellard_3,0,0.7460896,0.25391042,1
+499,0,1,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",1,25.0,1,2,113781,151.55,C22 C26,2.0,Allison,Allison_1,1,0.33053836,0.6694616,0
+500,0,3,"Svensson, Mr. Olof",0,24.0,0,0,350035,7.7958,,2.0,Svensson,Svensson_3,0,0.76593524,0.23406473,1
+501,0,3,"Calic, Mr. Petar",0,17.0,0,0,315086,8.6625,,2.0,Calic,Calic_3,0,0.7384289,0.2615711,1
+502,0,3,"Canavan, Miss. Mary",1,21.0,0,0,364846,7.75,,1.0,Canavan,Canavan_3,0,0.540196,0.45980397,1
+503,0,3,"O'Sullivan, Miss. Bridget Mary",1,29.69911764705882,0,0,330909,7.6292,,1.0,O'Sullivan,O'Sullivan_3,0,0.5509227,0.44907728,1
+504,0,3,"Laitinen, Miss. Kristina Sofia",1,37.0,0,0,4135,9.5875,,2.0,Laitinen,Laitinen_3,0,0.5922954,0.4077046,1
+505,1,1,"Maioni, Miss. Roberta",1,16.0,0,0,110152,86.5,B79,2.0,Maioni,Maioni_1,1,0.3547571,0.64524287,1
+506,0,1,"Penasco y Castellana, Mr. Victor de Satode",0,18.0,1,0,PC 17758,108.9,C65,0.0,Penasco y Castellana,Penasco y Castellana_1,1,0.3626984,0.63730156,0
+507,1,2,"Quick, Mrs. Frederick Charles (Jane Richards)",1,33.0,0,2,26360,26.0,,2.0,Quick,Quick_2,1,0.47308463,0.5269154,1
+509,0,3,"Olsen, Mr. Henry Margido",0,28.0,0,0,C 4001,22.525,,2.0,Olsen,Olsen_3,0,0.75095916,0.24904084,1
+510,1,3,"Lang, Mr. Fang",0,26.0,0,0,1601,56.4958,,2.0,Lang,Lang_3,0,0.7130091,0.28699088,0
+511,1,3,"Daly, Mr. Eugene Patrick",0,29.0,0,0,382651,7.75,,1.0,Daly,Daly_3,0,0.7241165,0.27588347,0
+512,0,3,"Webber, Mr. James",0,29.69911764705882,0,0,SOTON/OQ 3101316,8.05,,2.0,Webber,Webber_3,0,0.7514926,0.24850735,1
+514,1,1,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",1,54.0,1,0,PC 17603,59.4,,0.0,Rothschild,Rothschild_1,1,0.356139,0.64386094,1
+516,0,1,"Walker, Mr. William Anderson",0,47.0,0,0,36967,34.0208,D46,2.0,Walker,Walker_1,0,0.62753445,0.3724656,1
+517,1,2,"Lemore, Mrs. (Amelia Milley)",1,34.0,0,0,C.A. 34260,10.5,F33,2.0,Lemore,Lemore_2,0,0.5153071,0.4846929,0
+518,0,3,"Ryan, Mr. Patrick",0,29.69911764705882,0,0,371110,24.15,,1.0,Ryan,Ryan_3,0,0.6743024,0.3256976,1
+520,0,3,"Pavlovic, Mr. Stefo",0,32.0,0,0,349242,7.8958,,2.0,Pavlovic,Pavlovic_3,0,0.7536449,0.24635509,1
+521,1,1,"Perreault, Miss. Anne",1,30.0,0,0,12749,93.5,B73,2.0,Perreault,Perreault_1,1,0.3524304,0.64756966,1
+523,0,3,"Lahoud, Mr. Sarkis",0,29.69911764705882,0,0,2624,7.225,,0.0,Lahoud,Lahoud_3,0,0.69698656,0.3030135,1
+524,1,1,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",1,44.0,0,1,111361,57.9792,B18,0.0,Hippach,Hippach_1,1,0.3318612,0.66813886,1
+525,0,3,"Kassem, Mr. Fared",0,29.69911764705882,0,0,2700,7.2292,,0.0,Kassem,Kassem_3,0,0.6969829,0.3030171,1
+526,0,3,"Farrell, Mr. James",0,40.5,0,0,367232,7.75,,1.0,Farrell,Farrell_3,0,0.73461497,0.26538497,1
+527,1,2,"Ridsdale, Miss. Lucy",1,50.0,0,0,W./C. 14258,10.5,,2.0,Ridsdale,Ridsdale_2,0,0.5292111,0.47078887,0
+529,0,3,"Salonen, Mr. Johan Werner",0,39.0,0,0,3101296,7.925,,2.0,Salonen,Salonen_3,0,0.75934243,0.2406575,1
+531,1,2,"Quick, Miss. Phyllis May",1,2.0,1,1,26360,26.0,,2.0,Quick,Quick_2,1,0.47308463,0.5269154,1
+532,0,3,"Toufik, Mr. Nakli",0,29.69911764705882,0,0,2641,7.2292,,0.0,Toufik,Toufik_3,0,0.6969829,0.3030171,1
+534,1,3,"Peter, Mrs. Catherine (Catherine Rizk)",1,29.69911764705882,0,2,2668,22.3583,,0.0,Peter,Peter_3,0,0.5017236,0.4982764,0
+535,0,3,"Cacic, Miss. Marija",1,30.0,0,0,315084,8.6625,,2.0,Cacic,Cacic_3,0,0.6856948,0.31430522,1
+536,1,2,"Hart, Miss. Eva Miriam",1,7.0,0,2,F.C.C. 13529,26.25,,2.0,Hart,Hart_2,0,0.5557978,0.44420218,0
+537,0,1,"Butt, Major. Archibald Willingham",0,45.0,0,0,113050,26.55,B38,2.0,Butt,Butt_1,0,0.6331398,0.36686024,1
+538,1,1,"LeRoy, Miss. Bertha",1,30.0,0,0,PC 17761,106.425,,0.0,LeRoy,LeRoy_1,1,0.38774347,0.61225647,1
+541,1,1,"Crosby, Miss. Harriet R",1,36.0,0,2,WE/P 5735,71.0,B22,2.0,Crosby,Crosby_1,1,0.4952655,0.50473446,1
+543,0,3,"Andersson, Miss. Sigrid Elisabeth",1,11.0,4,2,347082,31.275,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,1
+544,1,2,"Beane, Mr. Edward",0,32.0,1,0,2908,26.0,,2.0,Beane,Beane_2,0,0.5825215,0.41747856,0
+545,0,1,"Douglas, Mr. Walter Donald",0,50.0,1,0,PC 17761,106.425,C86,0.0,Douglas,Douglas_1,1,0.38774347,0.61225647,0
+547,1,2,"Beane, Mrs. Edward (Ethel Clarke)",1,19.0,1,0,2908,26.0,,2.0,Beane,Beane_2,0,0.5825215,0.41747856,0
+548,1,2,"Padro y Manent, Mr. Julian",0,29.69911764705882,0,0,SC/PARIS 2146,13.8625,,0.0,Padro y Manent,Padro y Manent_2,0,0.6299411,0.37005895,0
+549,0,3,"Goldsmith, Mr. Frank John",0,33.0,1,1,363291,20.525,,2.0,Goldsmith,Goldsmith_3,0,0.6919919,0.30800804,1
+550,1,2,"Davies, Master. John Morgan Jr",0,8.0,1,1,C.A. 33112,36.75,,2.0,Davies,Davies_2,0,0.6380437,0.3619563,0
+551,1,1,"Thayer, Mr. John Borland Jr",0,17.0,0,2,17421,110.8833,C70,0.0,Thayer,Thayer_1,1,0.3777062,0.6222938,1
+552,0,2,"Sharp, Mr. Percival James R",0,27.0,0,0,244358,26.0,,2.0,Sharp,Sharp_2,0,0.67549527,0.3245048,1
+553,0,3,"O'Brien, Mr. Timothy",0,29.69911764705882,0,0,330979,7.8292,,1.0,O'Brien,O'Brien_3,0,0.6735639,0.32643604,1
+554,1,3,"Leeni, Mr. Fahim (""Philip Zenni"")",0,22.0,0,0,2620,7.225,,0.0,Leeni,Leeni_3,0,0.6883183,0.3116817,0
+555,1,3,"Ohman, Miss. Velin",1,22.0,0,0,347085,7.775,,2.0,Ohman,Ohman_3,0,0.57686037,0.4231396,0
+556,0,1,"Wright, Mr. George",0,62.0,0,0,113807,26.55,,2.0,Wright,Wright_1,0,0.64980495,0.35019508,1
+557,1,1,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",1,48.0,1,0,11755,39.6,A16,0.0,Duff Gordon,Duff Gordon_1,1,0.43446907,0.56553096,1
+558,0,1,"Robbins, Mr. Victor",0,29.69911764705882,0,0,PC 17757,227.525,,0.0,Robbins,Robbins_1,1,0.24900368,0.75099635,0
+559,1,1,"Taussig, Mrs. Emil (Tillie Mandelbaum)",1,39.0,1,1,110413,79.65,E67,2.0,Taussig,Taussig_1,1,0.43382668,0.5661734,1
+560,1,3,"de Messemaeker, Mrs. Guillaume Joseph (Emma)",1,36.0,1,0,345572,17.4,,2.0,de Messemaeker,de Messemaeker_3,0,0.5831311,0.41686887,0
+561,0,3,"Morrow, Mr. Thomas Rowan",0,29.69911764705882,0,0,372622,7.75,,1.0,Morrow,Morrow_3,0,0.72480917,0.27519077,1
+562,0,3,"Sivic, Mr. Husein",0,40.0,0,0,349251,7.8958,,2.0,Sivic,Sivic_3,0,0.76012444,0.23987553,1
+563,0,2,"Norman, Mr. Robert Douglas",0,28.0,0,0,218629,13.5,,2.0,Norman,Norman_2,0,0.6883912,0.31160876,1
+564,0,3,"Simmons, Mr. John",0,29.69911764705882,0,0,SOTON/OQ 392082,8.05,,2.0,Simmons,Simmons_3,0,0.7514926,0.24850735,1
+565,0,3,"Meanwell, Miss. (Marion Ogden)",1,29.69911764705882,0,0,SOTON/O.Q. 392087,8.05,,2.0,Meanwell,Meanwell_3,0,0.5855775,0.41442248,1
+566,0,3,"Davies, Mr. Alfred J",0,24.0,2,0,A/4 48871,24.15,,2.0,Davies,Davies_3,0,0.74062014,0.25937986,1
+567,0,3,"Stoytcheff, Mr. Ilia",0,19.0,0,0,349205,7.8958,,2.0,Stoytcheff,Stoytcheff_3,0,0.7411658,0.25883418,1
+568,0,3,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",1,29.0,0,4,349909,21.075,,2.0,Palsson,Palsson_3,0,0.60193235,0.39806765,1
+569,0,3,"Doharr, Mr. Tannous",0,29.69911764705882,0,0,2686,7.2292,,0.0,Doharr,Doharr_3,0,0.6969829,0.3030171,1
+570,1,3,"Jonsson, Mr. Carl",0,32.0,0,0,350417,7.8542,,2.0,Jonsson,Jonsson_3,0,0.75367635,0.24632365,0
+571,1,2,"Harris, Mr. George",0,62.0,0,0,S.W./PP 752,10.5,,2.0,Harris,Harris_2,0,0.70862776,0.2913722,0
+572,1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",1,53.0,2,0,11769,51.4792,C101,2.0,Appleton,Appleton_1,1,0.4178695,0.5821305,1
+574,1,3,"Kelly, Miss. Mary",1,29.69911764705882,0,0,14312,7.75,,1.0,Kelly,Kelly_3,0,0.63725704,0.362743,0
+575,0,3,"Rush, Mr. Alfred George John",0,16.0,0,0,A/4. 20589,8.05,,2.0,Rush,Rush_3,0,0.7378225,0.2621775,1
+576,0,3,"Patchett, Mr. George",0,19.0,0,0,358585,14.5,,2.0,Patchett,Patchett_3,0,0.7414186,0.25858143,1
+577,1,2,"Garside, Miss. Ethel",1,34.0,0,0,243880,13.0,,2.0,Garside,Garside_2,0,0.507052,0.492948,0
+578,1,1,"Silvey, Mrs. William Baird (Alice Munger)",1,39.0,1,0,13507,55.9,E44,2.0,Silvey,Silvey_1,0,0.50266707,0.49733284,0
+580,1,3,"Jussila, Mr. Eiriik",0,32.0,0,0,STON/O 2. 3101286,7.925,,2.0,Jussila,Jussila_3,0,0.64587164,0.35412833,0
+581,1,2,"Christy, Miss. Julie Rachel",1,25.0,1,1,237789,30.0,,2.0,Christy,Christy_2,1,0.47785485,0.5221451,1
+582,1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",1,39.0,1,1,17421,110.8833,C68,0.0,Thayer,Thayer_1,1,0.3777062,0.6222938,1
+583,0,2,"Downton, Mr. William James",0,54.0,0,0,28403,26.0,,2.0,Downton,Downton_2,0,0.6983465,0.30165344,1
+584,0,1,"Ross, Mr. John Hugo",0,36.0,0,0,13049,40.125,A10,0.0,Ross,Ross_1,0,0.54937994,0.45061997,1
+587,0,2,"Jarvis, Mr. John Denzil",0,47.0,0,0,237565,15.0,,2.0,Jarvis,Jarvis_2,0,0.7056836,0.29431644,1
+588,1,1,"Frolicher-Stehli, Mr. Maxmillian",0,60.0,1,1,13567,79.2,B41,0.0,Frolicher-Stehli,Frolicher-Stehli_1,0,0.535077,0.46492305,0
+589,0,3,"Gilinski, Mr. Eliezer",0,22.0,0,0,14973,8.05,,2.0,Gilinski,Gilinski_3,0,0.74413925,0.25586078,1
+590,0,3,"Murdlin, Mr. Joseph",0,29.69911764705882,0,0,A./5. 3235,8.05,,2.0,Murdlin,Murdlin_3,0,0.7514926,0.24850735,1
+593,0,3,"Elsbury, Mr. William James",0,47.0,0,0,A/5 3902,7.25,,2.0,Elsbury,Elsbury_3,0,0.7655421,0.2344579,1
+594,0,3,"Bourke, Miss. Mary",1,29.69911764705882,0,2,364848,7.75,,1.0,Bourke,Bourke_3,0,0.61882836,0.38117164,1
+596,0,3,"Van Impe, Mr. Jean Baptiste",0,36.0,1,1,345773,24.15,,2.0,Van Impe,Van Impe_3,0,0.63170123,0.3682988,1
+597,1,2,"Leitch, Miss. Jessie Wills",1,29.69911764705882,0,0,248727,33.0,,2.0,Leitch,Leitch_2,0,0.5367659,0.4632342,0
+598,0,3,"Johnson, Mr. Alfred",0,49.0,0,0,LINE,0.0,,2.0,Johnson,Johnson_3,0,0.7198647,0.2801353,1
+599,0,3,"Boulos, Mr. Hanna",0,29.69911764705882,0,0,2664,7.225,,0.0,Boulos,Boulos_3,0,0.57218045,0.42781952,1
+601,1,2,"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",1,24.0,2,1,243847,27.0,,2.0,Jacobsohn,Jacobsohn_2,0,0.58998287,0.41001716,0
+602,0,3,"Slabenoff, Mr. Petco",0,29.69911764705882,0,0,349214,7.8958,,2.0,Slabenoff,Slabenoff_3,0,0.75160986,0.24839008,1
+603,0,1,"Harrington, Mr. Charles H",0,29.69911764705882,0,0,113796,42.4,,2.0,Harrington,Harrington_1,0,0.59943223,0.40056777,1
+604,0,3,"Torber, Mr. Ernst William",0,44.0,0,0,364511,8.05,,2.0,Torber,Torber_3,0,0.7629174,0.23708259,1
+607,0,3,"Karaic, Mr. Milan",0,30.0,0,0,349246,7.8958,,2.0,Karaic,Karaic_3,0,0.7518804,0.24811962,1
+608,1,1,"Daniel, Mr. Robert Williams",0,27.0,0,0,113804,30.5,,2.0,Daniel,Daniel_1,0,0.6087254,0.39127457,0
+609,1,2,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",1,22.0,1,2,SC/Paris 2123,41.5792,,0.0,Laroche,Laroche_2,1,0.45633698,0.54366297,1
+610,1,1,"Shutes, Miss. Elizabeth W",1,40.0,0,0,PC 17582,153.4625,C125,2.0,Shutes,Shutes_1,1,0.37894955,0.6210505,1
+611,0,3,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",1,39.0,1,5,347082,31.275,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,1
+613,1,3,"Murphy, Miss. Margaret Jane",1,29.69911764705882,1,0,367230,15.5,,1.0,Murphy,Murphy_3,0,0.5426218,0.45737818,0
+614,0,3,"Horgan, Mr. John",0,29.69911764705882,0,0,370377,7.75,,1.0,Horgan,Horgan_3,0,0.72480917,0.27519077,1
+615,0,3,"Brocklebank, Mr. William Alfred",0,35.0,0,0,364512,8.05,,2.0,Brocklebank,Brocklebank_3,0,0.7560676,0.24393246,1
+616,1,2,"Herman, Miss. Alice",1,24.0,1,2,220845,65.0,,2.0,Herman,Herman_2,1,0.4536557,0.5463443,1
+617,0,3,"Danbom, Mr. Ernst Gilbert",0,34.0,1,1,347080,14.4,,2.0,Danbom,Danbom_3,0,0.67765325,0.32234675,1
+618,0,3,"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",1,26.0,1,0,A/5. 3336,16.1,,2.0,Lobb,Lobb_3,0,0.6731287,0.3268713,1
+619,1,2,"Becker, Miss. Marion Louise",1,4.0,2,1,230136,39.0,F4,2.0,Becker,Becker_2,0,0.54237175,0.4576282,0
+620,0,2,"Gavey, Mr. Lawrence",0,26.0,0,0,31028,10.5,,2.0,Gavey,Gavey_2,0,0.68887156,0.31112847,1
+623,1,3,"Nakid, Mr. Sahid",0,20.0,1,1,2653,15.7417,,0.0,Nakid,Nakid_3,0,0.58353627,0.41646373,0
+624,0,3,"Hansen, Mr. Henry Damsgaard",0,21.0,0,0,350029,7.8542,,2.0,Hansen,Hansen_3,0,0.7496498,0.25035012,1
+625,0,3,"Bowen, Mr. David John ""Dai""",0,21.0,0,0,54636,16.1,,2.0,Bowen,Bowen_3,0,0.74243355,0.25756645,1
+627,0,2,"Kirkland, Rev. Charles Leonard",0,57.0,0,0,219533,12.35,,1.0,Kirkland,Kirkland_2,0,0.68799686,0.31200317,1
+628,1,1,"Longley, Miss. Gretchen Fiske",1,21.0,0,0,13502,77.9583,D9,2.0,Longley,Longley_1,1,0.40345997,0.59654003,1
+629,0,3,"Bostandyeff, Mr. Guentcho",0,26.0,0,0,349224,7.8958,,2.0,Bostandyeff,Bostandyeff_3,0,0.74818295,0.25181708,1
+630,0,3,"O'Connell, Mr. Patrick D",0,29.69911764705882,0,0,334912,7.7333,,1.0,O'Connell,O'Connell_3,0,0.72482276,0.27517724,1
+631,1,1,"Barkworth, Mr. Algernon Henry Wilson",0,80.0,0,0,27042,30.0,A23,2.0,Barkworth,Barkworth_1,0,0.66141766,0.3385824,0
+632,0,3,"Lundahl, Mr. Johan Svensson",0,51.0,0,0,347743,7.0542,,2.0,Lundahl,Lundahl_3,0,0.7682375,0.2317625,1
+633,1,1,"Stahelin-Maeglin, Dr. Max",0,32.0,0,0,13214,30.5,B50,0.0,Stahelin-Maeglin,Stahelin-Maeglin_1,0,0.55482805,0.44517195,0
+634,0,1,"Parr, Mr. William Henry Marsh",0,29.69911764705882,0,0,112052,0.0,,2.0,Parr,Parr_1,0,0.64354867,0.35645133,1
+635,0,3,"Skoog, Miss. Mabel",1,9.0,3,2,347088,27.9,,2.0,Skoog,Skoog_3,0,0.65023565,0.3497644,1
+636,1,2,"Davis, Miss. Mary",1,28.0,0,0,237668,13.0,,2.0,Davis,Davis_2,1,0.4999009,0.5000991,1
+637,0,3,"Leinonen, Mr. Antti Gustaf",0,32.0,0,0,STON/O 2. 3101292,7.925,,2.0,Leinonen,Leinonen_3,0,0.75362283,0.24637718,1
+638,0,2,"Collyer, Mr. Harvey",0,31.0,1,1,C.A. 31921,26.25,,2.0,Collyer,Collyer_2,0,0.5465176,0.45348245,1
+639,0,3,"Panula, Mrs. Juha (Maria Emilia Ojala)",1,41.0,0,5,3101295,39.6875,,2.0,Panula,Panula_3,0,0.68693227,0.31306776,1
+640,0,3,"Thorneycroft, Mr. Percival",0,29.69911764705882,1,0,376564,16.1,,2.0,Thorneycroft,Thorneycroft_3,0,0.67505556,0.3249445,1
+641,0,3,"Jensen, Mr. Hans Peder",0,20.0,0,0,350050,7.8542,,2.0,Jensen,Jensen_3,0,0.75032055,0.24967937,1
+642,1,1,"Sagesser, Mlle. Emma",1,24.0,0,0,PC 17477,69.3,B35,0.0,Sagesser,Sagesser_1,1,0.31620294,0.68379706,1
+643,0,3,"Skoog, Miss. Margit Elizabeth",1,2.0,3,2,347088,27.9,,2.0,Skoog,Skoog_3,0,0.65023565,0.3497644,1
+645,1,3,"Baclini, Miss. Eugenie",1,0.75,2,1,2666,19.2583,,0.0,Baclini,Baclini_3,1,0.47753352,0.5224665,1
+646,1,1,"Harper, Mr. Henry Sleeper",0,48.0,1,0,PC 17572,76.7292,D33,0.0,Harper,Harper_1,1,0.45178148,0.54821855,1
+647,0,3,"Cor, Mr. Liudevit",0,19.0,0,0,349231,7.8958,,2.0,Cor,Cor_3,0,0.7411658,0.25883418,1
+648,1,1,"Simonius-Blumer, Col. Oberst Alfons",0,56.0,0,0,13213,35.5,A26,0.0,Simonius-Blumer,Simonius-Blumer_1,0,0.57656914,0.42343092,0
+649,0,3,"Willey, Mr. Edward",0,29.69911764705882,0,0,S.O./P.P. 751,7.55,,2.0,Willey,Willey_3,0,0.7518728,0.2481272,1
+650,1,3,"Stanley, Miss. Amy Zillah Elsie",1,23.0,0,0,CA. 2314,7.55,,2.0,Stanley,Stanley_3,0,0.67443943,0.32556057,0
+651,0,3,"Mitkoff, Mr. Mito",0,29.69911764705882,0,0,349221,7.8958,,2.0,Mitkoff,Mitkoff_3,0,0.75160986,0.24839008,1
+652,1,2,"Doling, Miss. Elsie",1,18.0,0,1,231919,23.0,,2.0,Doling,Doling_2,1,0.48647872,0.5135213,1
+655,0,3,"Hegarty, Miss. Hanora ""Nora""",1,18.0,0,0,365226,6.75,,1.0,Hegarty,Hegarty_3,0,0.5375752,0.4624248,1
+656,0,2,"Hickman, Mr. Leonard Mark",0,24.0,2,0,S.O.C. 14879,73.5,,2.0,Hickman,Hickman_2,0,0.6253112,0.37468877,1
+657,0,3,"Radeff, Mr. Alexander",0,29.69911764705882,0,0,349223,7.8958,,2.0,Radeff,Radeff_3,0,0.75160986,0.24839008,1
+659,0,2,"Eitemiller, Mr. George Floyd",0,23.0,0,0,29751,13.0,,2.0,Eitemiller,Eitemiller_2,0,0.6829668,0.31703326,1
+661,1,1,"Frauenthal, Dr. Henry William",0,50.0,2,0,PC 17611,133.65,,2.0,Frauenthal,Frauenthal_1,1,0.41736042,0.5826396,1
+662,0,3,"Badt, Mr. Mohamed",0,40.0,0,0,2623,7.225,,0.0,Badt,Badt_3,0,0.7071827,0.2928173,1
+663,0,1,"Colley, Mr. Edward Pomeroy",0,47.0,0,0,5727,25.5875,E58,2.0,Colley,Colley_1,0,0.6362155,0.36378446,1
+664,0,3,"Coleff, Mr. Peju",0,36.0,0,0,349210,7.4958,,2.0,Coleff,Coleff_3,0,0.75213295,0.24786705,1
+665,1,3,"Lindqvist, Mr. Eino William",0,20.0,1,0,STON/O 2. 3101285,7.925,,2.0,Lindqvist,Lindqvist_3,0,0.7421883,0.25781175,0
+666,0,2,"Hickman, Mr. Lewis",0,32.0,2,0,S.O.C. 14879,73.5,,2.0,Hickman,Hickman_2,0,0.6253112,0.37468877,1
+667,0,2,"Butler, Mr. Reginald Fenton",0,25.0,0,0,234686,13.0,,2.0,Butler,Butler_2,0,0.6853679,0.31463212,1
+668,0,3,"Rommetvedt, Mr. Knud Paust",0,29.69911764705882,0,0,312993,7.775,,2.0,Rommetvedt,Rommetvedt_3,0,0.7517017,0.24829821,1
+672,0,1,"Davidson, Mr. Thornton",0,31.0,1,0,F.C. 12750,52.0,B71,2.0,Davidson,Davidson_1,0,0.59080184,0.40919816,1
+673,0,2,"Mitchell, Mr. Henry Michael",0,70.0,0,0,C.A. 24580,10.5,,2.0,Mitchell,Mitchell_2,0,0.7263518,0.27364817,1
+675,0,2,"Watson, Mr. Ennis Hastings",0,29.69911764705882,0,0,239856,0.0,,2.0,Watson,Watson_2,0,0.7026261,0.29737395,1
+676,0,3,"Edvardsson, Mr. Gustaf Hjalmar",0,18.0,0,0,349912,7.775,,2.0,Edvardsson,Edvardsson_3,0,0.74020106,0.25979894,1
+677,0,3,"Sawyer, Mr. Frederick Charles",0,24.5,0,0,342826,8.05,,2.0,Sawyer,Sawyer_3,0,0.74661916,0.25338084,1
+678,1,3,"Turja, Miss. Anna Sofia",1,18.0,0,0,4138,9.8417,,2.0,Turja,Turja_3,0,0.56998914,0.4300108,0
+679,0,3,"Goodwin, Mrs. Frederick (Augusta Tyler)",1,43.0,1,6,CA 2144,46.9,,2.0,Goodwin,Goodwin_3,0,0.65810955,0.34189042,1
+680,1,1,"Cardeza, Mr. Thomas Drake Martinez",0,36.0,0,1,PC 17755,512.3292,B51 B53 B55,0.0,Cardeza,Cardeza_1,1,0.23137192,0.768628,1
+681,0,3,"Peters, Miss. Katie",1,29.69911764705882,0,0,330935,8.1375,,1.0,Peters,Peters_3,0,0.55038464,0.4496154,1
+682,1,1,"Hassab, Mr. Hammad",0,27.0,0,0,PC 17572,76.7292,D49,0.0,Hassab,Hassab_1,1,0.45178148,0.54821855,1
+684,0,3,"Goodwin, Mr. Charles Edward",0,14.0,5,2,CA 2144,46.9,,2.0,Goodwin,Goodwin_3,0,0.65810955,0.34189042,1
+685,0,2,"Brown, Mr. Thomas William Solomon",0,60.0,1,1,29750,39.0,,2.0,Brown,Brown_2,0,0.5556215,0.4443785,1
+686,0,2,"Laroche, Mr. Joseph Philippe Lemercier",0,25.0,1,2,SC/Paris 2123,41.5792,,0.0,Laroche,Laroche_2,1,0.45633695,0.54366297,0
+687,0,3,"Panula, Mr. Jaako Arnold",0,14.0,4,1,3101295,39.6875,,2.0,Panula,Panula_3,0,0.68693227,0.31306776,1
+688,0,3,"Dakic, Mr. Branko",0,19.0,0,0,349228,10.1708,,2.0,Dakic,Dakic_3,0,0.73938227,0.26061773,1
+690,1,1,"Madill, Miss. Georgette Alexandra",1,15.0,0,1,24160,211.3375,B5,2.0,Madill,Madill_1,1,0.26207933,0.73792064,1
+691,1,1,"Dick, Mr. Albert Adrian",0,31.0,1,0,17474,57.0,B20,2.0,Dick,Dick_1,1,0.47702459,0.5229754,1
+692,1,3,"Karun, Miss. Manca",1,4.0,0,1,349256,13.4167,,0.0,Karun,Karun_3,1,0.4790715,0.5209285,1
+693,1,3,"Lam, Mr. Ali",0,29.69911764705882,0,0,1601,56.4958,,2.0,Lam,Lam_3,0,0.7130091,0.28699088,0
+694,0,3,"Saad, Mr. Khalil",0,25.0,0,0,2672,7.225,,0.0,Saad,Saad_3,0,0.69442624,0.3055737,1
+695,0,1,"Weir, Col. John",0,60.0,0,0,113800,26.55,,2.0,Weir,Weir_1,0,0.6479787,0.3520213,1
+696,0,2,"Chapman, Mr. Charles Henry",0,52.0,0,0,248731,13.5,,2.0,Chapman,Chapman_2,0,0.6991798,0.30082017,1
+698,1,3,"Mullens, Miss. Katherine ""Katie""",1,29.69911764705882,0,0,35852,7.7333,,1.0,Mullens,Mullens_3,0,0.55081254,0.44918755,0
+699,0,1,"Thayer, Mr. John Borland",0,49.0,1,1,17421,110.8833,C68,0.0,Thayer,Thayer_1,1,0.3777062,0.6222938,0
+700,0,3,"Humblen, Mr. Adolf Mathias Nicolai Olsen",0,42.0,0,0,348121,7.65,F G63,2.0,Humblen,Humblen_3,0,0.76178575,0.23821428,1
+701,1,1,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",1,18.0,1,0,PC 17757,227.525,C62 C64,0.0,Astor,Astor_1,1,0.24900368,0.75099635,1
+702,1,1,"Silverthorne, Mr. Spencer Victor",0,35.0,0,0,PC 17475,26.2875,E24,2.0,Silverthorne,Silverthorne_1,0,0.62640214,0.37359786,0
+703,0,3,"Barbara, Miss. Saiide",1,18.0,0,1,2691,14.4542,,0.0,Barbara,Barbara_3,0,0.5119846,0.48801544,1
+704,0,3,"Gallagher, Mr. Martin",0,25.0,0,0,36864,7.7417,,1.0,Gallagher,Gallagher_3,0,0.7200263,0.27997375,1
+705,0,3,"Hansen, Mr. Henrik Juul",0,26.0,1,0,350025,7.8542,,2.0,Hansen,Hansen_3,0,0.7496498,0.25035012,1
+706,0,2,"Morley, Mr. Henry Samuel (""Mr Henry Marshall"")",0,39.0,0,0,250655,26.0,,2.0,Morley,Morley_2,0,0.58618397,0.41381598,1
+707,1,2,"Kelly, Mrs. Florence ""Fannie""",1,45.0,0,0,223596,13.5,,2.0,Kelly,Kelly_2,0,0.5197862,0.48021382,0
+708,1,1,"Calderhead, Mr. Edward Pennington",0,42.0,0,0,PC 17476,26.2875,E24,2.0,Calderhead,Calderhead_1,0,0.62640214,0.37359786,0
+709,1,1,"Cleaver, Miss. Alice",1,22.0,0,0,113781,151.55,,2.0,Cleaver,Cleaver_1,1,0.33053836,0.6694616,1
+711,1,1,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",1,24.0,0,0,PC 17482,49.5042,C90,0.0,Mayne,Mayne_1,1,0.3337504,0.6662496,1
+712,0,1,"Klaber, Mr. Herman",0,29.69911764705882,0,0,113028,26.55,C124,2.0,Klaber,Klaber_1,0,0.6240575,0.37594253,1
+714,0,3,"Larsson, Mr. August Viktor",0,29.0,0,0,7545,9.4833,,2.0,Larsson,Larsson_3,0,0.7504177,0.2495823,1
+715,0,2,"Greenberg, Mr. Samuel",0,52.0,0,0,250647,13.0,,2.0,Greenberg,Greenberg_2,0,0.7039262,0.29607382,1
+716,0,3,"Soholt, Mr. Peter Andreas Lauritz Andersen",0,19.0,0,0,348124,7.65,F G73,2.0,Soholt,Soholt_3,0,0.74443454,0.25556546,1
+717,1,1,"Endres, Miss. Caroline Louise",1,38.0,0,0,PC 17757,227.525,C45,0.0,Endres,Endres_1,1,0.24900368,0.75099635,1
+718,1,2,"Troutt, Miss. Edwina Celia ""Winnie""",1,27.0,0,0,34218,10.5,E101,2.0,Troutt,Troutt_2,1,0.4916513,0.5083487,1
+719,0,3,"McEvoy, Mr. Michael",0,29.69911764705882,0,0,36568,15.5,,1.0,McEvoy,McEvoy_3,0,0.7184752,0.28152475,1
+720,0,3,"Johnson, Mr. Malkolm Joackim",0,33.0,0,0,347062,7.775,,2.0,Johnson,Johnson_3,0,0.70584,0.29416007,1
+722,0,3,"Jensen, Mr. Svend Lauritz",0,17.0,1,0,350048,7.0542,,2.0,Jensen,Jensen_3,0,0.75032055,0.24967937,1
+723,0,2,"Gillespie, Mr. William Henry",0,34.0,0,0,12233,13.0,,2.0,Gillespie,Gillespie_2,0,0.6953649,0.30463508,1
+724,0,2,"Hodges, Mr. Henry Price",0,50.0,0,0,250643,13.0,,2.0,Hodges,Hodges_2,0,0.70993024,0.2900698,1
+725,1,1,"Chambers, Mr. Norman Campbell",0,27.0,1,0,113806,53.1,E8,2.0,Chambers,Chambers_1,1,0.48926985,0.51073015,1
+726,0,3,"Oreskovic, Mr. Luka",0,20.0,0,0,315094,8.6625,,2.0,Oreskovic,Oreskovic_3,0,0.671228,0.328772,1
+727,1,2,"Renouf, Mrs. Peter Henry (Lillian Jefferys)",1,30.0,3,0,31027,21.0,,2.0,Renouf,Renouf_2,0,0.59623194,0.4037681,0
+728,1,3,"Mannion, Miss. Margareth",1,29.69911764705882,0,0,36866,7.7375,,1.0,Mannion,Mannion_3,0,0.550808,0.44919196,0
+729,0,2,"Bryhl, Mr. Kurt Arnold Gottfrid",0,25.0,1,0,236853,26.0,,2.0,Bryhl,Bryhl_2,0,0.67311615,0.3268838,1
+730,0,3,"Ilmakangas, Miss. Pieta Sofia",1,25.0,1,0,STON/O2. 3101271,7.925,,2.0,Ilmakangas,Ilmakangas_3,0,0.5802227,0.41977727,1
+731,1,1,"Allen, Miss. Elisabeth Walton",1,29.0,0,0,24160,211.3375,B5,2.0,Allen,Allen_1,1,0.26207933,0.73792064,1
+732,0,3,"Hassan, Mr. Houssein G N",0,11.0,0,0,2699,18.7875,,0.0,Hassan,Hassan_3,0,0.67366195,0.32633802,1
+733,0,2,"Knight, Mr. Robert J",0,29.69911764705882,0,0,239855,0.0,,2.0,Knight,Knight_2,0,0.7026261,0.29737395,1
+734,0,2,"Berriman, Mr. William John",0,23.0,0,0,28425,13.0,,2.0,Berriman,Berriman_2,0,0.6829668,0.31703326,1
+735,0,2,"Troupiansky, Mr. Moses Aaron",0,23.0,0,0,233639,13.0,,2.0,Troupiansky,Troupiansky_2,0,0.6829668,0.31703326,1
+736,0,3,"Williams, Mr. Leslie",0,28.5,0,0,54636,16.1,,2.0,Williams,Williams_3,0,0.74425364,0.25574636,1
+738,1,1,"Lesurer, Mr. Gustave J",0,35.0,0,0,PC 17755,512.3292,B101,0.0,Lesurer,Lesurer_1,1,0.19608116,0.8039189,1
+739,0,3,"Ivanoff, Mr. Kanio",0,29.69911764705882,0,0,349201,7.8958,,2.0,Ivanoff,Ivanoff_3,0,0.75160986,0.24839008,1
+741,1,1,"Hawksford, Mr. Walter James",0,29.69911764705882,0,0,16988,30.0,D45,2.0,Hawksford,Hawksford_1,0,0.6124901,0.38750994,0
+742,0,1,"Cavendish, Mr. Tyrell William",0,36.0,1,0,19877,78.85,C46,2.0,Cavendish,Cavendish_1,1,0.46219912,0.53780085,0
+743,1,1,"Ryerson, Miss. Susan Parker ""Suzette""",1,21.0,2,2,PC 17608,262.375,B57 B59 B63 B66,0.0,Ryerson,Ryerson_1,1,0.1909898,0.8090102,1
+744,0,3,"McNamee, Mr. Neal",0,24.0,1,0,376566,16.1,,2.0,McNamee,McNamee_3,0,0.73986626,0.2601338,1
+745,1,3,"Stranden, Mr. Juho",0,31.0,0,0,STON/O 2. 3101288,7.925,,2.0,Stranden,Stranden_3,0,0.75274783,0.24725223,0
+746,0,1,"Crosby, Capt. Edward Gifford",0,70.0,1,1,WE/P 5735,71.0,B22,2.0,Crosby,Crosby_1,1,0.4952655,0.50473446,0
+747,0,3,"Abbott, Mr. Rossmore Edward",0,16.0,1,1,C.A. 2673,20.25,,2.0,Abbott,Abbott_3,0,0.66739196,0.332608,1
+748,1,2,"Sinkkonen, Miss. Anna",1,30.0,0,0,250648,13.0,,2.0,Sinkkonen,Sinkkonen_2,0,0.5022771,0.4977229,0
+749,0,1,"Marvin, Mr. Daniel Warner",0,19.0,1,0,113773,53.1,D30,2.0,Marvin,Marvin_1,0,0.5749604,0.4250396,1
+750,0,3,"Connaghton, Mr. Michael",0,31.0,0,0,335097,7.75,,1.0,Connaghton,Connaghton_3,0,0.72607946,0.27392054,1
+751,1,2,"Wells, Miss. Joan",1,4.0,1,1,29103,23.0,,2.0,Wells,Wells_2,1,0.46125707,0.53874296,1
+752,1,3,"Moor, Master. Meier",0,6.0,0,1,392096,12.475,E121,2.0,Moor,Moor_3,0,0.6642142,0.33578578,0
+753,0,3,"Vande Velde, Mr. Johannes Joseph",0,33.0,0,0,345780,9.5,,2.0,Vande Velde,Vande Velde_3,0,0.7532935,0.24670649,1
+754,0,3,"Jonkoff, Mr. Lalio",0,23.0,0,0,349204,7.8958,,2.0,Jonkoff,Jonkoff_3,0,0.7452614,0.25473866,1
+755,1,2,"Herman, Mrs. Samuel (Jane Laver)",1,48.0,1,2,220845,65.0,,2.0,Herman,Herman_2,1,0.4536557,0.5463443,1
+756,1,2,"Hamalainen, Master. Viljo",0,0.67,1,1,250649,14.5,,2.0,Hamalainen,Hamalainen_2,0,0.5817541,0.4182459,0
+757,0,3,"Carlsson, Mr. August Sigfrid",0,28.0,0,0,350042,7.7958,,2.0,Carlsson,Carlsson_3,0,0.7501357,0.24986425,1
+758,0,2,"Bailey, Mr. Percy Andrew",0,18.0,0,0,29108,11.5,,2.0,Bailey,Bailey_2,0,0.67818093,0.32181907,1
+759,0,3,"Theobald, Mr. Thomas Leonard",0,34.0,0,0,363294,8.05,,2.0,Theobald,Theobald_3,0,0.7552356,0.24476443,1
+760,1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",1,33.0,0,0,110152,86.5,B77,2.0,Rothes,Rothes_1,1,0.3547571,0.64524287,1
+761,0,3,"Garfirth, Mr. John",0,29.69911764705882,0,0,358585,14.5,,2.0,Garfirth,Garfirth_3,0,0.7414186,0.25858143,1
+762,0,3,"Nirva, Mr. Iisakki Antino Aijo",0,41.0,0,0,SOTON/O2 3101272,7.125,,2.0,Nirva,Nirva_3,0,0.76144075,0.23855922,1
+763,1,3,"Barah, Mr. Hanna Assi",0,20.0,0,0,2663,7.2292,,0.0,Barah,Barah_3,0,0.6859128,0.31408715,0
+764,1,1,"Carter, Mrs. William Ernest (Lucile Polk)",1,36.0,1,2,113760,120.0,B96 B98,2.0,Carter,Carter_1,1,0.41425818,0.5857418,1
+765,0,3,"Eklund, Mr. Hans Linus",0,16.0,0,0,347074,7.775,,2.0,Eklund,Eklund_3,0,0.73803943,0.2619606,1
+766,1,1,"Hogeboom, Mrs. John C (Anna Andrews)",1,51.0,1,0,13502,77.9583,D11,2.0,Hogeboom,Hogeboom_1,1,0.40345997,0.59654003,1
+767,0,1,"Brewe, Dr. Arthur Jackson",0,29.69911764705882,0,0,112379,39.6,,0.0,Brewe,Brewe_1,0,0.5423663,0.45763367,1
+769,0,3,"Moran, Mr. Daniel J",0,29.69911764705882,1,0,371110,24.15,,1.0,Moran,Moran_3,0,0.6728309,0.32716906,1
+770,0,3,"Gronnestad, Mr. Daniel Danielsen",0,32.0,0,0,8471,8.3625,,2.0,Gronnestad,Gronnestad_3,0,0.7532919,0.24670811,1
+771,0,3,"Lievens, Mr. Rene Aime",0,24.0,0,0,345781,9.5,,2.0,Lievens,Lievens_3,0,0.7450088,0.25499117,1
+772,0,3,"Jensen, Mr. Niels Peder",0,48.0,0,0,350047,7.8542,,2.0,Jensen,Jensen_3,0,0.75032055,0.24967937,1
+775,1,2,"Hocking, Mrs. Elizabeth (Eliza Needs)",1,54.0,1,3,29105,23.0,,2.0,Hocking,Hocking_2,0,0.6098622,0.39013776,0
+776,0,3,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",0,18.0,0,0,347078,7.75,,2.0,Myhrman,Myhrman_3,0,0.7402206,0.25977933,1
+777,0,3,"Tobin, Mr. Roger",0,29.69911764705882,0,0,383121,7.75,F38,1.0,Tobin,Tobin_3,0,0.72480917,0.27519077,1
+780,1,1,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",1,43.0,0,1,24160,211.3375,B3,2.0,Robert,Robert_1,1,0.26207933,0.73792064,1
+781,1,3,"Ayoub, Miss. Banoura",1,13.0,0,0,2687,7.2292,,0.0,Ayoub,Ayoub_3,1,0.4968037,0.50319636,1
+782,1,1,"Dick, Mrs. Albert Adrian (Vera Gillespie)",1,17.0,1,0,17474,57.0,B20,2.0,Dick,Dick_1,1,0.47702459,0.5229754,1
+783,0,1,"Long, Mr. Milton Clyde",0,29.0,0,0,113501,30.0,D6,2.0,Long,Long_1,0,0.6116578,0.38834214,1
+784,0,3,"Johnston, Mr. Andrew G",0,29.69911764705882,1,2,W./C. 6607,23.45,,2.0,Johnston,Johnston_3,0,0.6682481,0.33175188,1
+785,0,3,"Ali, Mr. William",0,25.0,0,0,SOTON/O.Q. 3101312,7.05,,2.0,Ali,Ali_3,0,0.7473895,0.2526105,1
+787,1,3,"Sjoblom, Miss. Anna Sofia",1,18.0,0,0,3101265,7.4958,,2.0,Sjoblom,Sjoblom_3,0,0.57243335,0.42756662,0
+788,0,3,"Rice, Master. George Hugh",0,8.0,4,1,382652,29.125,,1.0,Rice,Rice_3,0,0.65795904,0.34204096,1
+789,1,3,"Dean, Master. Bertram Vere",0,1.0,1,2,C.A. 2315,20.575,,2.0,Dean,Dean_3,0,0.724662,0.275338,0
+790,0,1,"Guggenheim, Mr. Benjamin",0,46.0,0,0,PC 17593,79.2,B82 B84,0.0,Guggenheim,Guggenheim_1,0,0.5070195,0.4929804,1
+792,0,2,"Gaskell, Mr. Alfred",0,16.0,0,0,239865,26.0,,2.0,Gaskell,Gaskell_2,0,0.6734675,0.32653245,1
+793,0,3,"Sage, Miss. Stella Anna",1,29.69911764705882,8,2,CA. 2343,69.55,,2.0,Sage,Sage_3,0,0.63729495,0.36270505,1
+795,0,3,"Dantcheff, Mr. Ristiu",0,25.0,0,0,349203,7.8958,,2.0,Dantcheff,Dantcheff_3,0,0.74722326,0.25277677,1
+796,0,2,"Otter, Mr. Richard",0,39.0,0,0,28213,13.0,,2.0,Otter,Otter_2,0,0.7003306,0.29966938,1
+798,1,3,"Osman, Mrs. Mara",1,31.0,0,0,349244,8.6833,,2.0,Osman,Osman_3,0,0.5864268,0.41357315,0
+799,0,3,"Ibrahim Shawah, Mr. Yousseff",0,30.0,0,0,2685,7.2292,,0.0,Ibrahim Shawah,Ibrahim Shawah_3,0,0.6973032,0.30269685,1
+800,0,3,"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",1,30.0,1,1,345773,24.15,,2.0,Van Impe,Van Impe_3,0,0.63170123,0.3682988,1
+801,0,2,"Ponesell, Mr. Martin",0,34.0,0,0,250647,13.0,,2.0,Ponesell,Ponesell_2,0,0.7039262,0.29607382,1
+802,1,2,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",1,31.0,1,1,C.A. 31921,26.25,,2.0,Collyer,Collyer_2,0,0.5465176,0.45348245,0
+804,1,3,"Thomas, Master. Assad Alexander",0,0.42,0,1,2625,8.5167,,0.0,Thomas,Thomas_3,0,0.65854084,0.3414591,0
+805,1,3,"Hedman, Mr. Oskar Arvid",0,27.0,0,0,347089,6.975,,2.0,Hedman,Hedman_3,0,0.74983305,0.25016695,0
+806,0,3,"Johansson, Mr. Karl Johan",0,31.0,0,0,347063,7.775,,2.0,Johansson,Johansson_3,0,0.75050366,0.24949636,1
+807,0,1,"Andrews, Mr. Thomas Jr",0,39.0,0,0,112050,0.0,A36,2.0,Andrews,Andrews_1,1,0.48981467,0.51018524,0
+808,0,3,"Pettersson, Miss. Ellen Natalia",1,18.0,0,0,347087,7.775,,2.0,Pettersson,Pettersson_3,0,0.5721424,0.42785758,1
+810,1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",1,33.0,1,0,113806,53.1,E8,2.0,Chambers,Chambers_1,1,0.48926985,0.51073015,1
+811,0,3,"Alexander, Mr. William",0,26.0,0,0,3474,7.8875,,2.0,Alexander,Alexander_3,0,0.74818933,0.25181067,1
+812,0,3,"Lester, Mr. James",0,39.0,0,0,A/4 48871,24.15,,2.0,Lester,Lester_3,0,0.74062014,0.25937986,1
+813,0,2,"Slemen, Mr. Richard James",0,35.0,0,0,28206,10.5,,2.0,Slemen,Slemen_2,0,0.6986679,0.30133203,1
+814,0,3,"Andersson, Miss. Ebba Iris Alfrida",1,6.0,4,2,347082,31.275,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,1
+816,0,1,"Fry, Mr. Richard",0,29.69911764705882,0,0,112058,0.0,B102,2.0,Fry,Fry_1,0,0.64354867,0.35645133,1
+817,0,3,"Heininen, Miss. Wendla Maria",1,23.0,0,0,STON/O2. 3101290,7.925,,2.0,Heininen,Heininen_3,0,0.577878,0.422122,1
+818,0,2,"Mallet, Mr. Albert",0,31.0,1,1,S.C./PARIS 2079,37.0042,,0.0,Mallet,Mallet_2,0,0.5877449,0.41225514,1
+819,0,3,"Holm, Mr. John Fredrik Alexander",0,43.0,0,0,C 7075,6.45,,2.0,Holm,Holm_3,0,0.7633867,0.23661326,1
+822,1,3,"Lulic, Mr. Nikola",0,27.0,0,0,315098,8.6625,,2.0,Lulic,Lulic_3,0,0.7485404,0.2514596,0
+824,1,3,"Moor, Mrs. (Beila)",1,27.0,0,1,392096,12.475,E121,2.0,Moor,Moor_3,0,0.6642142,0.33578578,0
+825,0,3,"Panula, Master. Urho Abraham",0,2.0,4,1,3101295,39.6875,,2.0,Panula,Panula_3,0,0.68693227,0.31306776,1
+826,0,3,"Flynn, Mr. John",0,29.69911764705882,0,0,368323,6.95,,1.0,Flynn,Flynn_3,0,0.725134,0.27486598,1
+827,0,3,"Lam, Mr. Len",0,29.69911764705882,0,0,1601,56.4958,,2.0,Lam,Lam_3,0,0.7130091,0.28699088,1
+828,1,2,"Mallet, Master. Andre",0,1.0,0,2,S.C./PARIS 2079,37.0042,,0.0,Mallet,Mallet_2,0,0.5877449,0.41225514,0
+829,1,3,"McCormack, Mr. Thomas Joseph",0,29.69911764705882,0,0,367228,7.75,,1.0,McCormack,McCormack_3,0,0.72480917,0.27519077,0
+830,1,1,"Stone, Mrs. George Nelson (Martha Evelyn)",1,62.0,0,0,113572,80.0,B28,3.0,Stone,Stone_1,1,0.41631082,0.58368915,1
+832,1,2,"Richards, Master. George Sibley",0,0.83,1,1,29106,18.75,,2.0,Richards,Richards_2,0,0.60395813,0.39604187,0
+833,0,3,"Saad, Mr. Amin",0,29.69911764705882,0,0,2671,7.2292,,0.0,Saad,Saad_3,0,0.69442624,0.3055737,1
+835,0,3,"Allum, Mr. Owen George",0,18.0,0,0,2223,8.3,,2.0,Allum,Allum_3,0,0.7397891,0.2602109,1
+837,0,3,"Pasic, Mr. Jakob",0,21.0,0,0,315097,8.6625,,2.0,Pasic,Pasic_3,0,0.742645,0.257355,1
+839,1,3,"Chip, Mr. Chang",0,32.0,0,0,1601,56.4958,,2.0,Chip,Chip_3,0,0.7130091,0.28699088,0
+840,1,1,"Marechal, Mr. Pierre",0,29.69911764705882,0,0,11774,29.7,C47,0.0,Marechal,Marechal_1,0,0.55285984,0.44714013,0
+842,0,2,"Mudd, Mr. Thomas Charles",0,16.0,0,0,S.O./P.P. 3,10.5,,2.0,Mudd,Mudd_2,0,0.6150156,0.3849843,1
+844,0,3,"Lemberopolous, Mr. Peter L",0,34.5,0,0,2683,6.4375,,0.0,Lemberopolous,Lemberopolous_3,0,0.7026003,0.29739964,1
+845,0,3,"Culumovic, Mr. Jeso",0,17.0,0,0,315090,8.6625,,2.0,Culumovic,Culumovic_3,0,0.7384289,0.2615711,1
+847,0,3,"Sage, Mr. Douglas Bullen",0,29.69911764705882,8,2,CA. 2343,69.55,,2.0,Sage,Sage_3,0,0.63729495,0.36270505,1
+848,0,3,"Markoff, Mr. Marin",0,35.0,0,0,349213,7.8958,,0.0,Markoff,Markoff_3,0,0.7018603,0.2981397,1
+849,0,2,"Harper, Rev. John",0,28.0,0,1,248727,33.0,,2.0,Harper,Harper_2,0,0.5367659,0.4632342,1
+851,0,3,"Andersson, Master. Sigvard Harald Elias",0,4.0,4,2,347082,31.275,,2.0,Andersson,Andersson_3,0,0.6203551,0.37964493,1
+852,0,3,"Svensson, Mr. Johan",0,74.0,0,0,347060,7.775,,2.0,Svensson,Svensson_3,0,0.76593524,0.23406473,1
+856,1,3,"Aks, Mrs. Sam (Leah Rosen)",1,18.0,0,1,392091,9.35,,2.0,Aks,Aks_3,0,0.5705014,0.4294986,0
+857,1,1,"Wick, Mrs. George Dennick (Mary Hitchcock)",1,45.0,1,1,36928,164.8667,,2.0,Wick,Wick_1,1,0.30132502,0.698675,1
+858,1,1,"Daly, Mr. Peter Denis ",0,51.0,0,0,113055,26.55,E17,2.0,Daly,Daly_1,0,0.6393081,0.36069188,0
+859,1,3,"Baclini, Mrs. Solomon (Latifa Qurban)",1,24.0,0,3,2666,19.2583,,0.0,Baclini,Baclini_3,1,0.47753352,0.5224665,1
+860,0,3,"Razi, Mr. Raihed",0,29.69911764705882,0,0,2629,7.2292,,0.0,Razi,Razi_3,0,0.6969829,0.3030171,1
+861,0,3,"Hansen, Mr. Claus Peter",0,41.0,2,0,350026,14.1083,,2.0,Hansen,Hansen_3,0,0.7496498,0.25035012,1
+862,0,2,"Giles, Mr. Frederick Edward",0,21.0,1,0,28134,11.5,,2.0,Giles,Giles_2,0,0.6819268,0.31807315,1
+863,1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",1,48.0,0,0,17466,25.9292,D17,2.0,Swift,Swift_1,1,0.44011885,0.5598811,1
+864,0,3,"Sage, Miss. Dorothy Edith ""Dolly""",1,29.69911764705882,8,2,CA. 2343,69.55,,2.0,Sage,Sage_3,0,0.63729495,0.36270505,1
+865,0,2,"Gill, Mr. John William",0,24.0,0,0,233866,13.0,,2.0,Gill,Gill_2,0,0.6841739,0.3158261,1
+866,1,2,"Bystrom, Mrs. (Karolina)",1,42.0,0,0,236852,13.0,,2.0,Bystrom,Bystrom_2,0,0.5166981,0.48330194,0
+867,1,2,"Duran y More, Miss. Asuncion",1,27.0,1,0,SC/PARIS 2149,13.8583,,0.0,Duran y More,Duran y More_2,1,0.4331932,0.5668068,1
+868,0,1,"Roebling, Mr. Washington Augustus II",0,31.0,0,0,PC 17590,50.4958,A24,2.0,Roebling,Roebling_1,0,0.592397,0.407603,1
+869,0,3,"van Melkebeke, Mr. Philemon",0,29.69911764705882,0,0,345777,9.5,,2.0,van Melkebeke,van Melkebeke_3,0,0.75038797,0.24961206,1
+870,1,3,"Johnson, Master. Harold Theodor",0,4.0,1,1,347742,11.1333,,2.0,Johnson,Johnson_3,0,0.70584,0.29416007,0
+871,0,3,"Balkic, Mr. Cerin",0,26.0,0,0,349248,7.8958,,2.0,Balkic,Balkic_3,0,0.74818295,0.25181708,1
+872,1,1,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",1,47.0,1,1,11751,52.5542,D35,2.0,Beckwith,Beckwith_1,0,0.5043283,0.49567172,0
+873,0,1,"Carlsson, Mr. Frans Olof",0,33.0,0,0,695,5.0,B51 B53 B55,2.0,Carlsson,Carlsson_1,1,0.304997,0.695003,0
+874,0,3,"Vander Cruyssen, Mr. Victor",0,47.0,0,0,345765,9.0,,2.0,Vander Cruyssen,Vander Cruyssen_3,0,0.7642655,0.23573449,1
+875,1,2,"Abelson, Mrs. Samuel (Hannah Wizosky)",1,28.0,1,0,P/PP 3381,24.0,,0.0,Abelson,Abelson_2,0,0.5232826,0.47671744,0
+876,1,3,"Najib, Miss. Adele Kiamie ""Jane""",1,15.0,0,0,2667,7.225,,0.0,Najib,Najib_3,1,0.49930486,0.5006951,1
+879,0,3,"Laleff, Mr. Kristo",0,29.69911764705882,0,0,349217,7.8958,,2.0,Laleff,Laleff_3,0,0.75160986,0.24839008,1
+880,1,1,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",1,56.0,0,1,11767,83.1583,C50,0.0,Potter,Potter_1,1,0.32814828,0.67185175,1
+881,1,2,"Shelley, Mrs. William (Imanita Parrish Hall)",1,25.0,0,1,230433,26.0,,2.0,Shelley,Shelley_2,1,0.49663982,0.50336015,1
+882,0,3,"Markun, Mr. Johann",0,33.0,0,0,349257,7.8958,,2.0,Markun,Markun_3,0,0.75450546,0.24549457,1
+883,0,3,"Dahlberg, Miss. Gerda Ulrika",1,22.0,0,0,7552,10.5167,,2.0,Dahlberg,Dahlberg_3,0,0.5739976,0.42600244,1
+884,0,2,"Banfield, Mr. Frederick James",0,28.0,0,0,C.A./SOTON 34068,10.5,,2.0,Banfield,Banfield_2,0,0.69116867,0.3088313,1
+885,0,3,"Sutehall, Mr. Henry Jr",0,25.0,0,0,SOTON/OQ 392076,7.05,,2.0,Sutehall,Sutehall_3,0,0.74787426,0.25212574,1
+888,1,1,"Graham, Miss. Margaret Edith",1,19.0,0,0,112053,30.0,B42,2.0,Graham,Graham_1,1,0.38876736,0.61123264,1
+889,0,3,"Johnston, Miss. Catherine Helen ""Carrie""",1,29.69911764705882,1,2,W./C. 6607,23.45,,2.0,Johnston,Johnston_3,0,0.6682481,0.33175188,1
+891,0,3,"Dooley, Mr. Patrick",0,32.0,0,0,370376,7.75,,1.0,Dooley,Dooley_3,0,0.72703934,0.2729607,1
